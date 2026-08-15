@@ -1,0 +1,149 @@
+Scenario: cancel_appointment (Rescheduling)
+Description: Cancel an appointment outright, no reschedule.
+Started: 2026-08-14T18:36:47.700952
+------------------------------------------------------------
+[22:36:53] AGENT (practice): This call may be recorded for quality and training purposes.
+[22:36:55] AGENT (practice): Para Español, oprima el 2.
+[22:36:55] PATIENT (bot): Oh, está bien, voy a seguir en español. ¿En qué le puedo ayudar hoy?
+[22:36:57] AGENT (practice): Thank you.
+[22:36:58] PATIENT (bot): Claro, Daniel Osei aquí. Quería cancelar mi cita de mañana por la mañana. No voy a reprogramar por ahora, solo quiero confirmar que se cancele. ¿Podemos hacerlo?
+[22:37:13] AGENT (practice): calling Pivot Point Orphanpedics.
+[22:37:15] AGENT (practice): Would you like to create a demo patient profile?
+[22:37:18] AGENT (practice): I just need your first and last name.
+[22:37:18] PATIENT (bot): Claro, mi nombre es Daniel Osei. Con eso debería bastar para ubicar la cita y cancelarla, ¿verdad?
+[22:37:24] AGENT (practice): Would you like to connect to a Spanish-speaking agent?
+[22:37:24] PATIENT (bot): No, gracias. Así estoy bien. Solo necesito confirmar que se cancele la cita de mañana.
+[22:37:44] AGENT (practice): LaGustaria, ConActorsCon, uh...
+[22:37:45] PATIENT (bot): No, no es necesario. Prefiero seguir así. Solo necesito saber si la cita de mañana ya quedó cancelada completamente, ¿lo puede confirmar?
+[22:37:57] PATIENT (bot): De nada.
+[22:37:58] AGENT (practice): Thank you for clarifying.
+[22:38:03] AGENT (practice): If you need help with anything else or have a specific question, please let me know. I'm here to assist you.
+[22:38:04] PATIENT (bot): No, eso sería todo. Muchas gracias por la ayuda. Hasta luego.
+[22:38:17] AGENT (practice): Understood. If you need any assistance or have any questions, feel free to let me know. I'm here to help.
+[22:38:18] PATIENT (bot): Perfecto, eso es todo lo que necesitaba. Muchas gracias, adiós.
+[22:38:32] AGENT (practice): Perfecto. Si necessitas ayuda con algo más, aquí estoy.
+[22:38:35] PATIENT (bot): No, ya estuvo. Muchas gracias por todo, que tengas un buen día.
+[22:38:35] AGENT (practice): and that I can help you today.
+[22:38:51] AGENT (practice): Si necessitas algor leno futuro, no dudes in di Cermello.
+[22:38:51] PATIENT (bot): Igualmente, hasta luego.
+[22:38:52] AGENT (practice): Que tengas un buen dia.
+[22:39:07] AGENT (practice): See Necessitus.
+[22:39:11] AGENT (practice): Iudemas Adelante, Acqui Estere. Quintenas un buen dia.
+[22:39:12] PATIENT (bot): Claro, muchas gracias, hasta pronto.
+[22:39:28] AGENT (practice): Perfecto, si tienes alguna pregunta o necesitas ayuda, solodime. ¿En qué puedo ayudarte hoy?
+[22:39:29] PATIENT (bot): No, ya todo quedó claro, y como ya confirmé la cancelación de la cita, no hay más dudas. Te agradezco mucho, que tengas un buen día.
+[22:39:52] PATIENT (bot): Igualmente, hasta luego.
+[22:39:52] AGENT (practice): Si cambias de opinión o necesitas ayuda más adelante, acué esté. Que tengas un buen día.
+[22:40:09] PATIENT (bot): Perfecto, muchas gracias. Adiós.
+[22:40:10] AGENT (practice): Defect you, where do? See necessitas algo. Aquae aster.
+[22:40:24] PATIENT (bot): Claro, muchas gracias por la ayuda. Que tengas un buen día.
+[22:40:24] AGENT (practice): GENIAL! Si necesitas algo mas solo avisame. Lestoi aqui para ayudarte.
+[22:40:45] AGENT (practice): Perfecto, C Necessitas, Iuda, and L Futuro. No dudes and contact term.
+[22:40:48] PATIENT (bot): Gracias, igualmente para ti. Hasta luego.
+[22:40:48] AGENT (practice): Quae tendes un excelente dia.
+[22:41:01] PATIENT (bot): Perfecto, muchas gracias. Adiós.
+[22:41:02] AGENT (practice): Dinara, si necessitas auromas acquiescer, cu tengas un gran dia?
+[22:41:15] PATIENT (bot): De acuerdo, gracias de nuevo. Hasta pronto.
+[22:41:16] AGENT (practice): Perfecto. Si necesitas algo mas, solo dime. Estoy aquí para ayudarte.
+[22:41:38] PATIENT (bot): Muchas gracias, que tengas un excelente día también. Adiós.
+[22:41:38] AGENT (practice): Perfecto! Si necesitas ayuda en el futuro, no dudes en escribirme. Que tengas un excelente día.
+[22:41:59] AGENT (practice): Perfecto. Si necessitas algo mas, aquia stare, quatengas unbuendia.
+[22:42:00] PATIENT (bot): Gracias, igualmente, hasta luego.
+[22:42:12] AGENT (practice): De nada, si necesitas ayuda en el futuro aquae estere. Que tengas buen día.
+[22:42:14] PATIENT (bot): Muy amable, hasta pronto.
+[22:42:14] AGENT (practice): on Excellente Dia!
+[22:42:33] AGENT (practice): Then nada, si necesitas al domas, no dudes in disarmelo. Quaetangus un grandia.
+[22:42:33] PATIENT (bot): Perfecto, muchas gracias. Adiós.
+[22:42:47] AGENT (practice): PERFECTO, SAE NECESSITUS ALGOMAS AQUI ESTER, QUO TENGUS UN EXCELLENTE DAIA.
+[22:42:47] PATIENT (bot): Gracias, igualmente, que tengas un gran día.
+[22:43:01] AGENT (practice): Donata. Sin necessitas alvo mas, acquiescer para ayudarte, que tengas un brandia.
+[22:43:01] PATIENT (bot): Perfecto, hasta luego.
+[22:43:08] AGENT (practice): Perfecto. C Necessitas Algo Mas.
+[22:43:13] AGENT (practice): No dudes, and de Cermelo. Quo tengas un excelente día.
+[22:43:14] PATIENT (bot): Gracias, igualmente. Adiós.
+[22:43:31] AGENT (practice): Perfecto. Se necessitas algo mas.
+[22:43:33] AGENT (practice): Acquiescere. Cutanios anbuendia.
+[22:43:34] PATIENT (bot): Muchas gracias. Que tengas un excelente día también. Adiós.
+[22:43:51] AGENT (practice): Perfecto, see Necessitus Algomas?
+[22:43:53] AGENT (practice): Acquiescer.
+[22:43:55] AGENT (practice): Señores, un excelente día.
+[22:43:56] PATIENT (bot): Gracias, igualmente. Hasta luego.
+[22:44:02] AGENT (practice): Denata
+[22:44:07] AGENT (practice): C. necessitis alveo mass aqueo stare para iu dart
+[22:44:10] AGENT (practice): Que tengas un excelente día.
+[22:44:10] PATIENT (bot): De acuerdo, muchas gracias. Hasta luego.
+[22:44:29] AGENT (practice): The Nada, C Necessitas Algomas Aquae Aster, Quaetanga's Ungran Dyer
+[22:44:31] PATIENT (bot): Perfecto, muchas gracias. Adiós.
+[22:44:36] AGENT (practice): Perfecto.
+[22:44:41] AGENT (practice): Si necessitas albomas acquiescere, quotandus an excellente daea.
+[22:44:42] PATIENT (bot): Gracias, igualmente, un gran día para ti también.
+[22:44:50] AGENT (practice): De nada.
+[22:44:52] AGENT (practice): See necessitas.
+[22:44:56] AGENT (practice): Algo moss aquea stair para iu dart
+[22:45:00] PATIENT (bot): Gracias, cuídate mucho. Adiós.
+[22:45:00] AGENT (practice): Cue Tenga's Excellente Daya.
+[22:45:12] PATIENT (bot): Gracias, igualmente, hasta luego.
+[22:45:13] AGENT (practice): De nada, si necesitas algo más, acquiester, que tengas un gran día.
+[22:45:26] AGENT (practice): Dena, si necessitas algo mos acquiescer para ayudarte, que tengas un excelente dia.
+[22:45:27] PATIENT (bot): Muy amable, hasta luego.
+[22:45:42] AGENT (practice): Nada si necessitas algo mas.
+[22:45:48] AGENT (practice): Aquae estere, quae tangas ungrandia.
+[22:45:48] PATIENT (bot): Gracias, igualmente, cuídate mucho. Adiós.
+[22:46:04] PATIENT (bot): Muchas gracias, de verdad. Hasta luego.
+[22:46:05] AGENT (practice): No. Si necessitas algo mas, acquiescer para ayudarte, que tengas un excelente dia.
+[22:46:25] PATIENT (bot): Igualmente, un gran día para ti. Adiós.
+[22:46:25] AGENT (practice): Donata sinecessitas algo mas, acquiescere, cu tendis ungrandia.
+[22:46:45] AGENT (practice): Denata, si necessitas algo mas acquiescere, qui tengas un gran dia.
+[22:46:46] PATIENT (bot): Gracias, hasta luego.
+[22:46:59] PATIENT (bot): Muchas gracias, hasta pronto.
+[22:47:00] AGENT (practice): Donata sine sicitas, algo mas, acquiescere pera iudarte, quae tangas an excellente dia.
+[22:47:19] PATIENT (bot): Gracias, que tengas un gran día también. Adiós.
+[22:47:19] AGENT (practice): Dinara, si necessitas algo mas, acui ester, que tengas un gran dia.
+[22:47:30] AGENT (practice): Donala! Si necesitas algo mas, aqui.
+[22:47:32] AGENT (practice): Ester Paraayudart.
+[22:47:34] AGENT (practice): Quoting its own excellent a dire
+[22:47:36] PATIENT (bot): Gracias, igualmente. Adiós.
+[22:47:42] AGENT (practice): Donata.
+[22:47:51] AGENT (practice): Sinicessitas algomas aquae stare para iudarte. Quo tengas un excelente dia?
+[22:47:51] PATIENT (bot): Gracias, igualmente. Hasta luego.
+[22:48:00] AGENT (practice): De nada. Si necesitas algo mas.
+[22:48:06] AGENT (practice): acquiescere para iudarte. Que tendas un excellente dia.
+[22:48:06] PATIENT (bot): Gracias, igualmente. Hasta luego.
+[22:48:18] AGENT (practice): Ganada. Sine Assisitus Aldo Mas, Aquae Aster, Para Iudarte.
+[22:48:21] AGENT (practice): CUTENGAS UNEXCELLENTE DAIA
+[22:48:22] PATIENT (bot): Gracias, lo mismo para ti. Hasta luego.
+[22:48:38] PATIENT (bot): Gracias, hasta luego.
+[22:48:38] AGENT (practice): De nada, si necesitas algo mas, acquiescer para ayudarte, que tengas un excelente dia.
+[22:48:49] AGENT (practice): Donata sinecessitas ad homos aqueus der para iu dart.
+[22:48:52] PATIENT (bot): Gracias, igualmente que tengas un excelente día. Adiós.
+[22:48:52] AGENT (practice): Cui tegnis on excellente dia.
+[22:49:12] AGENT (practice): Phenata sinecessitas albomas aquae ester para iudart.
+[22:49:14] AGENT (practice): Quaetaneous Unexcellente Daia
+[22:49:14] PATIENT (bot): Gracias a ti. Hasta luego.
+[22:49:30] AGENT (practice): De nada, si necesitas algo mas.
+[22:49:33] AGENT (practice): Acquiescere para iudarte.
+[22:49:35] AGENT (practice): Que tengas un excelente dia.
+[22:49:35] PATIENT (bot): Gracias, igualmente. Adiós.
+[22:49:54] AGENT (practice): Denana, si necessitas algo mas, acquae estere para aeudart.
+[22:49:56] AGENT (practice): Quaetanius Unexcellante Dea
+[22:49:56] PATIENT (bot): Gracias, igualmente. Hasta luego.
+[22:50:11] PATIENT (bot): Muchas gracias, hasta pronto.
+[22:50:12] AGENT (practice): De nada, si necesitas algo más aquiester para ayudarte. Que tengas un excelente día.
+[22:50:24] AGENT (practice): Denata
+[22:50:33] PATIENT (bot): Gracias, igualmente. Adiós.
+[22:50:33] AGENT (practice): Sinicicitus algomas aqueaster para iudarte, qui tengas un excellente dia.
+[22:50:48] AGENT (practice): Donata si necessitis algromos aque ester para aeudart. Que tengas un excelente dia.
+[22:50:49] PATIENT (bot): Gracias, igualmente. Hasta luego.
+[22:51:04] AGENT (practice): Do nada si necesitas algo mas aque ester para ayudarte. Que tengas un excelente dia.
+[22:51:16] AGENT (practice): Denata C. Necessitans, AlgoMass
+[22:51:17] AGENT (practice): AquiaStare
+[22:51:23] AGENT (practice): Para Ayudart. Quo tangos on excellente dia.
+[22:51:23] PATIENT (bot): Gracias, igualmente, hasta luego.
+[22:51:37] AGENT (practice): SI NANA SI NECESSITUS ALGOMAS AQUI ESTER PARA IUDART QUOTENGAS UNEXCELLANTE DAIA
+[22:51:49] AGENT (practice): Denata, Sinicestitas AlgoMos
+[22:51:53] AGENT (practice): Acquiescere para iudarte. Quo tangas unexcellante daia.
+[22:52:03] AGENT (practice): Are you still there?
+[22:52:15] PATIENT (bot): Entendido, que tengas un buen día. Adiós.
+[22:52:15] AGENT (practice): I am going to end the call now. Goodbye.
+------------------------------------------------------------
+Ended: 2026-08-14T18:52:19.740535

@@ -1,0 +1,55 @@
+Scenario: refill_urgent_no_appt (Refills)
+Description: Edge case: urgent refill request with no upcoming appointment on file.
+Started: 2026-08-14T18:45:14.444378
+------------------------------------------------------------
+[22:45:21] AGENT (practice): This call may be recorded for quality and training purposes.
+[22:45:22] AGENT (practice): Para Español, oprima el 2.
+[22:45:22] PATIENT (bot): Ah, no hay problema, puedo hablar en español. Dígame, ¿qué
+[22:45:24] AGENT (practice): Thank you for...
+[22:45:26] PATIENT (bot): Hola, disculpe, creo que se cortó un poco. Soy Marcus Webb. Necesito saber si me pueden ayudar con un resurtido de mi medicamento, la metformina. Se me acabó hoy y no tengo ninguna cita programada. ¿Qué opciones tengo?
+[22:45:43] AGENT (practice): How can I help you today?
+[22:45:45] PATIENT (bot): Sí, hola. Mire, como le comentaba, se me acabó hoy la metformina que tomo y no tengo una cita programada pronto. ¿Habría alguna manera de que me autoricen un resurtido sin necesidad de cita inmediata, o qué podría hacer en este caso?
+[22:46:10] AGENT (practice): How can I assist you today?
+[22:46:12] PATIENT (bot): Claro, lo que necesito es saber si me pueden aprobar un resurtido de mi medicamento, la metformina, sin tener que venir a consulta. Porque se me acabó hoy y no tengo ninguna cita programada. ¿Qué opciones tengo para resolver esto?
+[22:46:17] AGENT (practice): Would you like to connect to a Spanish-speaking agent?
+[22:46:17] PATIENT (bot): No, no es necesario. Podemos seguir en inglés. Solo necesito saber si pueden aprobarme un resurtido de la metformina sin cita, o qué tengo que hacer.
+[22:46:49] AGENT (practice): LaGustaria conectors con an agente que hablo espanol.
+[22:46:51] PATIENT (bot): No, no es necesario. Prefiero resolverlo ahora mismo. Solo quiero saber si pueden autorizarme el resurtido de mi metformina sin una cita, o cuáles son mis opciones.
+[22:47:24] AGENT (practice): Could you please clarify what you mean by noise necessary? Are you asking about the importance of noise in a specific context, such as audio, electronics, data analysis, or another field? Or do you have a different question in mind? Let me know so I can assist you accurately.
+[22:47:25] PATIENT (bot): Perdón, creo que hubo una confusión. No estoy preguntando sobre ruido. Lo que necesito es saber si pueden recetarme mi metformina otra vez, sin que tenga que ir a una cita en persona. ¿Me podrían aclarar eso?
+[22:47:56] AGENT (practice): It seems like your message PURSE ON might be a typo or could have a specific meaning. Could you please clarify what you mean by PURSE ON? Are you referring to the City of PURSE turning something on or is there another context you have in mind? Let me know how I can assist you.
+[22:47:57] PATIENT (bot): No, no hay ningún error. Lo que estoy diciendo es que no tengo una cita en persona programada. Solo quiero saber si pueden aprobarme el resurtido de la metformina sin tener que ir a la consulta. ¿Me explico?
+[22:48:19] AGENT (practice): Thank you for your response. If you have any specific questions or need assistance with something, please let me know. I'm here to help.
+[22:48:19] PATIENT (bot): Mire, lo que necesito es una respuesta clara: ¿pueden aprobarme un resurtido de mi metformina sin cita, o tengo que agendar una visita con el doctor?
+[22:48:35] AGENT (practice): It looks like you wrote, meet it. Could you please clarify what you mean or provide a bit more context?
+[22:48:44] AGENT (practice): Are you referring to meeting someone or something, or is there a specific topic or task you'd like help with? Let me know how I can assist you.
+[22:48:45] PATIENT (bot): No, disculpe si no quedó claro. Lo que necesito es el resurtido de mi metformina. La pregunta es: ¿me lo pueden autorizar sin tener una cita, o necesito agendar una consulta con el doctor?
+[22:49:06] AGENT (practice): If you need anything or have any questions in the future, feel free to let me know. I'm here to help!
+[22:49:06] PATIENT (bot): Agradezco su atención, pero sigo necesitando una respuesta concreta. ¿Pueden aprobarme el resurtido de la metformina sin cita, o es obligatorio agendar una consulta?
+[22:49:29] PATIENT (bot): Está bien, muchas gracias. Voy a llamar directamente a la clínica para aclararlo. Hasta luego.
+[22:49:29] AGENT (practice): If you need any assistance or want to discuss something, just let me know.
+[22:49:47] AGENT (practice): Okay, no problem if you need anything else
+[22:49:48] AGENT (practice): Just let me know!
+[22:49:49] PATIENT (bot): De acuerdo, eso era todo lo que necesitaba. Muchas gracias. Adiós.
+[22:50:07] PATIENT (bot): Claro, gracias. Que tenga un buen día. Adiós.
+[22:50:07] AGENT (practice): Okay, if you need help with anything else, just let me know.
+[22:50:18] AGENT (practice): Donata Sainesasidas Ayuda Conaldo Moss.
+[22:50:22] PATIENT (bot): Muchas gracias, igualmente. Hasta luego.
+[22:50:23] AGENT (practice): Aqui estoy para IUDART. Que tengas un buen día.
+[22:50:44] AGENT (practice): De nada, si necesitas algo mas. No dudes in Deezer Mellow. Estoy aquí para ayudarte.
+[22:50:44] PATIENT (bot): Perfecto, muchas gracias. Adiós.
+[22:51:00] AGENT (practice): Perfecto, CTNs alguna otra pregunta o, necesitas ayuda, acquiescer, que tendas un excelente dia.
+[22:51:00] PATIENT (bot): De acuerdo, muchas gracias. Que tenga un buen día. Adiós.
+[22:51:21] AGENT (practice): Perfecto, psi necessitas, algo mass, solo dime. Estoy athle para ayudar.
+[22:51:21] PATIENT (bot): Muy amable, gracias otra vez. Hasta luego.
+[22:51:39] AGENT (practice): Heal! Si necesitas algo más, aquí estoy.
+[22:51:39] PATIENT (bot): Gracias, todo claro. Adiós.
+[22:51:47] AGENT (practice): De nada. Synaesthetist. Bye.
+[22:51:56] PATIENT (bot): Igualmente, muchas gracias. Adiós.
+[22:51:57] AGENT (practice): Albo Mas in El Futuro, No Dudes in Preventar. Q Tenga's Unexcellente Dia.
+[22:52:19] AGENT (practice): Banana! Si necesitas ayuda en cualquier momento, acuéstere. Que tengas un gran día.
+[22:52:27] AGENT (practice): Are you still there?
+[22:52:38] AGENT (practice): I am going to end the call now. Goodbye.
+[22:52:39] PATIENT (bot): Entendido, gracias por su tiempo. Adiós.
+------------------------------------------------------------
+Ended: 2026-08-14T18:52:44.508110

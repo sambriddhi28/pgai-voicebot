@@ -1,0 +1,111 @@
+Scenario: refill_urgent_no_appt (Refills)
+Description: Edge case: urgent refill request with no upcoming appointment on file.
+Started: 2026-08-14T18:49:03.408766
+------------------------------------------------------------
+[22:49:08] AGENT (practice): This call may be recorded for quality and training purposes.
+[22:49:10] AGENT (practice): Para Español, oprima el 2.
+[22:49:11] PATIENT (bot): Está bien, voy a seguir en español. ¿En qué le puedo ayudar hoy?
+[22:49:13] AGENT (practice): Thank you.
+[22:49:13] PATIENT (bot): Perdón, no le entendí bien. ¿Podría decirme qué necesita con su medicamento?
+[22:49:24] AGENT (practice): calling Pivot Point Orthopedics.
+[22:49:30] AGENT (practice): Would you like to create a demo patient profile? I just need your first and last name to get started.
+[22:49:32] PATIENT (bot): Ah, claro, mi nombre es Marcus Webb. Pero, mire, yo ya soy paciente y llamo porque me quedé sin mi metformina hoy y no tengo cita programada. Necesito saber si me pueden autorizar un resurtido sin tener que ir a consulta, o cuáles son mis opciones.
+[22:49:50] AGENT (practice): Your patient profile is set up and your date of birth is July 4, 2000 for demo purposes. How may I help you today?
+[22:49:53] PATIENT (bot): Bueno, en realidad esa fecha no es la mía. Yo soy Marcus Webb, y lo que necesito es que me ayuden con mi metformina, porque me quedé sin ella hoy. No tengo cita próxima y quisiera saber si hay forma de que me autoricen un resurtido sin tener que pasar por consulta.
+[22:50:13] AGENT (practice): Hi Marcus, what can I help you with today?
+[22:50:15] PATIENT (bot): Hola, sí, mire, me quedé sin mi metformina hoy mismo y no tengo ninguna cita programada. Entonces quería saber si me pueden autorizar un resurtido sin tener que ir a una consulta primero, o qué opciones tengo.
+[22:50:40] AGENT (practice): Hi, Marcus. What would you like to do today?
+[22:50:41] PATIENT (bot): Bueno, lo que necesito es un resurtido de mi metformina. Me quedé sin el medicamento hoy y no tengo cita programada. ¿Hay alguna forma de que me autoricen el resurtido sin tener que ir a una consulta?
+[22:51:05] AGENT (practice): Hi, Marcus. How can I assist you today?
+[22:51:06] PATIENT (bot): Lo que necesito es saber si me pueden autorizar un resurtido de mi metformina sin cita. Me quedé sin pastillas hoy y no tengo consulta próxima. ¿Qué opciones tengo?
+[22:51:26] AGENT (practice): Hi Marcus, how can I help you today?
+[22:51:28] PATIENT (bot): Necesito que me ayuden con un tema urgente: me quedé sin mi metformina hoy y no tengo cita programada. ¿Podrían decirme si es posible autorizar un resurtido sin consulta, o qué puedo hacer?
+[22:51:50] AGENT (practice): Hi, Marcus. What can I do for you today?
+[22:51:52] PATIENT (bot): Bueno, me quedé sin mi metformina hoy y no tengo una cita programada. ¿Pueden ayudarme a ver si es posible obtener un resurtido sin tener que hacer una consulta, o qué opciones tengo?
+[22:52:15] AGENT (practice): Hi, Marcus. How can I assist you today?
+[22:52:24] AGENT (practice): Are you still there?
+[22:52:26] PATIENT (bot): Sí, aquí sigo. Como le mencionaba, me quedé sin mi metformina hoy y no tengo una cita programada. ¿Podrían decirme si es posible autorizar un resurtido sin consulta, o qué opciones tengo?
+[22:52:42] AGENT (practice): I'm here. What would you like to do, Marcus?
+[22:52:43] PATIENT (bot): Lo que quiero es saber si me pueden autorizar un resurtido de mi metformina sin tener que ir a una consulta, porque ya se me terminó hoy. ¿Qué opciones tengo?
+[22:53:03] AGENT (practice): I'm here, Marcus. What would you like to do?
+[22:53:04] PATIENT (bot): Necesito que me autoricen un resurtido de mi metformina. ¿Se puede hacer eso sin tener una cita programada, o tengo que ver al doctor primero?
+[22:53:24] AGENT (practice): I'm here, Marcus. How can I help?
+[22:53:25] PATIENT (bot): Lo que necesito es un resurtido de mi metformina. ¿Me pueden ayudar a conseguirlo sin tener que programar una cita primero, o qué opciones hay?
+[22:53:45] AGENT (practice): I'm here, Marcus. What do you need help with?
+[22:53:47] PATIENT (bot): Necesito ayuda para que me autoricen un resurtido de mi metformina, porque ya se me acabó hoy y no tengo una cita programada. ¿Qué puedo hacer en este caso?
+[22:54:06] AGENT (practice): I'm here, Marcus.
+[22:54:08] AGENT (practice): What can I help you with?
+[22:54:09] PATIENT (bot): Lo que necesito es que me digan si pueden autorizarme un resurtido de mi metformina sin tener que hacer una cita. ¿Hay alguna manera de resolver esto?
+[22:54:30] AGENT (practice): I'm here, Marcus. How can I assist you?
+[22:54:31] PATIENT (bot): Necesito que me autoricen un resurtido de mi metformina. ¿Hay alguna forma de hacerlo sin tener que programar una cita?
+[22:54:51] AGENT (practice): I'm here, Marcus. What would you like to do next?
+[22:55:00] AGENT (practice): Are you still there?
+[22:55:02] PATIENT (bot): Sí, aquí sigo. Como le decía, lo que necesito es que me autoricen el resurtido de mi metformina. ¿Hay alguna manera de hacerlo sin tener que programar una cita?
+[22:55:17] AGENT (practice): I'm Debra Marcus, what would you like to do?
+[22:55:18] PATIENT (bot): Lo que quiero es que me confirmen si pueden autorizarme el resurtido de mi metformina sin una consulta. ¿Me podrían ayudar con eso?
+[22:55:37] AGENT (practice): I'm Hamm Marcus, what do you need help with?
+[22:55:38] PATIENT (bot): Lo que necesito es el resurtido de mi metformina. ¿Pueden autorizarlo sin que tenga que programar una cita?
+[22:55:56] AGENT (practice): I'm Hannah Marcus.
+[22:55:58] AGENT (practice): How can I help you today?
+[22:55:59] PATIENT (bot): Sólo quiero saber si pueden autorizar mi resurtido de metformina sin una cita. ¿Me lo pueden confirmar?
+[22:56:16] AGENT (practice): I'm here, Marcus.
+[22:56:18] AGENT (practice): What can I help you with?
+[22:56:27] AGENT (practice): Are you still there?
+[22:56:28] PATIENT (bot): Sí, aquí estoy. Necesito que me confirmen si pueden autorizarme el resurtido de mi metformina sin tener que programar una consulta.
+[22:56:47] AGENT (practice): I'm here, Marcus.
+[22:56:48] AGENT (practice): What would you like to do next?
+[22:56:49] PATIENT (bot): Mire, lo único que quiero es saber si pueden autorizarme el resurtido de mi metformina sin una cita. ¿Me puede ayudar con eso?
+[22:57:03] AGENT (practice): Could you tell me a bit more about what you need help with?
+[22:57:04] PATIENT (bot): Claro, me quedé sin mi metformina hoy. No tengo una cita programada pronto. Entonces necesito saber si me pueden autorizar el resurtido sin consulta, o qué alternativas tengo.
+[22:57:09] AGENT (practice): Would you like to connect to a Spanish-speaking agent?
+[22:57:10] PATIENT (bot): No es necesario, podemos seguir así. Solo quiero confirmar si me pueden autorizar el resurtido de mi metformina sin una cita.
+[22:57:38] AGENT (practice): Decia que yo lo conecte con un agente que habla español.
+[22:57:39] PATIENT (bot): No, gracias, no hace falta. Prefiero que me ayuden ustedes. Solo quiero resolver lo del resurtido de mi metformina sin tener que programar una cita.
+[22:57:56] PATIENT (bot): De acuerdo, lo que necesito es saber si pueden autorizarme el resurtido de mi metformina sin tener que agendar una cita. ¿Me podrían ayudar con eso?
+[22:57:56] AGENT (practice): No problem. We can continue in English. How can I help you today?
+[22:58:17] AGENT (practice): We'll continue in English.
+[22:58:18] AGENT (practice): What can I help you with today?
+[22:58:19] PATIENT (bot): Necesito que me confirmen si pueden autorizarme el resurtido de mi metformina sin tener que hacer una cita. Gracias.
+[22:58:39] AGENT (practice): Alright, we'll keep going in English. What do you need help with today?
+[22:58:40] PATIENT (bot): Lo que necesito es que me ayuden a conseguir el resurtido de mi metformina sin tener que programar una cita. ¿Podrían confirmarme si es posible?
+[22:59:01] AGENT (practice): Alright, we'll continue in English. What can I help you with today?
+[22:59:03] PATIENT (bot): Entiendo. Necesito saber si pueden autorizar el resurtido de mi metformina sin que tenga que hacer una cita. ¿Me pueden confirmar eso?
+[22:59:24] AGENT (practice): Alright, we'll continue in English. What can I help you with today?
+[22:59:25] PATIENT (bot): Lo que necesito hoy es el resurtido de mi metformina sin tener que programar una cita. ¿Pueden ayudarme con eso?
+[22:59:44] AGENT (practice): Alright, we'll keep going in English. What do you need help with today?
+[22:59:45] PATIENT (bot): Está bien, necesito que me autoricen el resurtido de mi metformina. ¿Es posible sin una cita?
+[23:00:05] AGENT (practice): No problem. We can continue in English. How can I help you today?
+[23:00:06] PATIENT (bot): De acuerdo. Necesito que me confirmen si pueden autorizar el resurtido de mi metformina sin tener que hacer una cita. ¿Me lo pueden confirmar?
+[23:00:27] AGENT (practice): Alright, we'll continue in English. What could I log you with today?
+[23:00:29] PATIENT (bot): Está bien, una última vez: quiero saber si pueden aprobar el resurtido de mi metformina sin que yo tenga que agendar una cita. ¿Me pueden confirmar eso, por favor?
+[23:00:49] AGENT (practice): How can I help you today, Marcus?
+[23:00:50] PATIENT (bot): Necesito que me confirmen si pueden autorizar el resurtido de mi metformina sin tener que agendar una cita. ¿Es posible?
+[23:01:09] AGENT (practice): How can I help you today, Marcus?
+[23:01:09] PATIENT (bot): Necesito saber si pueden autorizar un resurtido de mi metformina sin cita. ¿Me lo pueden confirmar?
+[23:01:28] PATIENT (bot): Necesito el resurtido de mi metformina. ¿Pueden autorizarlo sin que tenga que programar una cita?
+[23:01:28] AGENT (practice): How can I help you today, Marcus?
+[23:01:45] AGENT (practice): How can I help you today, Marcus?
+[23:01:46] PATIENT (bot): Necesito el resurtido de mi metformina. ¿Me lo pueden autorizar sin una cita?
+[23:02:02] AGENT (practice): Hoping to help you today, Marcus.
+[23:02:03] PATIENT (bot): Necesito que me autoricen el resurtido de mi metformina sin tener que programar una cita. ¿Es posible?
+[23:02:20] AGENT (practice): How can I help you today, Marcus?
+[23:02:21] PATIENT (bot): Necesito el resurtido de mi metformina. ¿Me pueden autorizar eso sin que tenga que hacer una cita?
+[23:02:39] AGENT (practice): How can I help you today, Margaret?
+[23:02:39] PATIENT (bot): Necesito que me confirmen si pueden autorizar el resurtido de mi metformina sin tener que programar una cita.
+[23:02:56] AGENT (practice): How can I help you today, Marcus?
+[23:02:58] PATIENT (bot): Lo que necesito es el resurtido de mi metformina. ¿Pueden autorizarlo sin que programe una cita?
+[23:03:15] AGENT (practice): Are you still there?
+[23:03:15] PATIENT (bot): Sí, aquí estoy. Solo quiero saber si pueden autorizar el resurtido de mi metformina sin que tenga que hacer una cita.
+[23:03:34] AGENT (practice): Are you still there, Marcus?
+[23:03:34] PATIENT (bot): Sí, sigo aquí. Solo quiero saber si me pueden autorizar el resurtido de mi metformina sin tener que programar una cita.
+[23:03:52] AGENT (practice): Are you still there?
+[23:03:53] PATIENT (bot): Sí, aquí estoy. Solo quiero que me confirmen si pueden autorizarme el resurtido de mi metformina sin tener que agendar una cita.
+[23:04:06] AGENT (practice): I'm here, Marcus. What would you like to do today?
+[23:04:07] PATIENT (bot): Necesito que me autoricen el resurtido de mi metformina sin tener que agendar una cita. ¿Pueden ayudarme con eso?
+[23:04:15] PATIENT (bot): Entendido,
+[23:04:16] AGENT (practice): Transferring you now. Thank you.
+[23:04:16] AGENT (practice): Hello.
+[23:04:20] PATIENT (bot): De acuerdo, gracias. Adiós.
+[23:04:21] AGENT (practice): You've reached the pretty good AI test line. Goodbye.
+------------------------------------------------------------
+Ended: 2026-08-14T19:04:29.678088

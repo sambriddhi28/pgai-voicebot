@@ -1,0 +1,7 @@
+Scenario: simple_scheduling (Scheduling)
+Description: Book a routine check-up next week.
+Started: 2026-08-14T18:07:42.998012
+------------------------------------------------------------
+[22:07:43] SYSTEM/ERROR: {"type": "error", "event_id": "event_ECuLvZh0LPuNdkDY6OO6e", "error": {"type": "insufficient_quota", "code": "credit_balance_exhausted", "message": "You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.", "param": null, "event_id": null}}
+------------------------------------------------------------
+Ended: 2026-08-14T18:07:46.020803

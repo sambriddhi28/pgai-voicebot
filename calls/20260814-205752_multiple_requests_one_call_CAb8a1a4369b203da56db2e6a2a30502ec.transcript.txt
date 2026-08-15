@@ -1,0 +1,21 @@
+Scenario: multiple_requests_one_call (Edge case)
+Description: Bundle several requests into a single call to test topic-switching.
+Started: 2026-08-14T20:57:52.612000
+------------------------------------------------------------
+[00:57:59] AGENT (practice): This call may be recorded for quality and training purposes.
+[00:58:00] PATIENT (bot): Lo siento, creo que me he confundido de opción. Necesito hablar con
+[00:58:00] AGENT (practice): Para Español, oprima el 2.
+[00:58:01] AGENT (practice): Thank you
+[00:58:02] PATIENT (bot): Hi, um, I’d like to reschedule my appointment. It's currently on Friday, and I want to move it to next Monday.
+[00:58:14] AGENT (practice): I can help with that.
+[00:58:18] AGENT (practice): Before we get started, would you like to create a demo patient profile?
+[00:58:19] AGENT (practice): I just need your first and last name.
+[00:58:20] PATIENT (bot): Sure, my first name is Nina, and my last name is Petrov.
+[00:58:33] PATIENT (bot): Alright,
+[00:58:34] AGENT (practice): Your patient profile is set up.
+[00:58:39] AGENT (practice): And your date of birth is July 4, 2000 for demo purposes.
+[00:58:40] AGENT (practice): How can I help you today?
+[00:58:40] PATIENT (bot): Thanks. I need to reschedule my appointment from Friday to next Monday.
+[00:58:52] AGENT (practice): I see you have two upcoming appointments, both on Monday, August 17th.
+------------------------------------------------------------
+Ended: 2026-08-14T20:59:53.370572

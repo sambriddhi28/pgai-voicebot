@@ -1,0 +1,51 @@
+Scenario: interruption_barge_in (Edge case)
+Description: Interrupt the agent mid-sentence to test barge-in handling.
+Started: 2026-08-14T20:43:07.955086
+------------------------------------------------------------
+[00:43:14] AGENT (practice): This call may be recorded for quality and training purposes.
+[00:43:15] AGENT (practice): Para Español, oprima el 2.
+[00:43:15] PATIENT (bot): Hola, sí, claro. ¿En qué puedo ayudarte hoy?
+[00:43:18] AGENT (practice): Thank you for calling Pivot.
+[00:43:19] PATIENT (bot): Oh, hola, yo quería ver si puedo agendar una cita para algún momento pronto.
+[00:43:25] AGENT (practice): Would you like to connect to a Spanish-speaking agent?
+[00:43:26] PATIENT (bot): Bueno, en realidad no hay problema con el idioma. Lo que quiero es saber si hay alguna cita disponible. Y, espera, perdona, ¿en la mañana habría algún espacio?
+[00:43:49] AGENT (practice): Custaria Connectors Canangente Que Hable Español
+[00:43:50] PATIENT (bot): No, no hace falta, estoy bien así. Solo necesito saber qué horarios de mañana tienen disponibles.
+[00:44:01] AGENT (practice): I'm going to help you today.
+[00:44:02] PATIENT (bot): Como te decía, quiero agendar una cita, y me interesa saber si hay huecos por la mañana. ¿Me puedes confirmar eso?
+[00:44:21] AGENT (practice): How can I assist you today?
+[00:44:22] PATIENT (bot): Sí, mira, justo te estaba diciendo: lo que me interesa es agendar una cita para un horario en la mañana. ¿Qué opciones tienes?
+[00:44:32] AGENT (practice): Go ahead
+[00:44:34] AGENT (practice): What can I help you with?
+[00:44:35] PATIENT (bot): Quiero agendar una cita en la mañana, ¿qué horarios tienes disponibles?
+[00:44:51] AGENT (practice): Please tell me how I can assist you.
+[00:44:52] PATIENT (bot): Perdona, lo que necesito es agendar una cita en la mañana. ¿Me puedes decir qué horarios tienes disponibles por la mañana?
+[00:45:11] AGENT (practice): What would you like to discuss?
+[00:45:11] PATIENT (bot): Ya, mira, solo quiero concretar una cita en la mañana. ¿Tienes algún horario disponible a primera hora?
+[00:45:21] AGENT (practice): Don, please let me know how I can help.
+[00:45:23] PATIENT (bot): Bueno, gracias por tu paciencia. Solo quiero confirmar: ¿hay citas disponibles en la mañana?
+[00:45:40] AGENT (practice): Let me know what you need help with.
+[00:45:40] PATIENT (bot): Necesito agendar una cita en la mañana, ¿me puedes decir qué horarios tienes disponibles temprano?
+[00:45:57] AGENT (practice): What can I do for you?
+[00:45:58] PATIENT (bot): Bueno, ya veo que no estamos avanzando. Solo quiero saber los horarios de la mañana para agendar. ¿Me puedes decir alguno?
+[00:46:17] PATIENT (bot): Está bien, mira, por favor, confírmame si hay alguna cita disponible en la mañana, por ejemplo entre las 8 y las 11.
+[00:46:17] AGENT (practice): How can I assist you?
+[00:46:34] AGENT (practice): How can I help you today?
+[00:46:36] PATIENT (bot): Mira, necesito agendar una cita en la mañana. ¿Tienes algún horario disponible entre las 8 y las 11?
+[00:46:53] AGENT (practice): How can I help you today?
+[00:46:55] PATIENT (bot): Creo que estamos dando vueltas, pero lo que realmente quiero es agendar esa cita en la mañana. ¿Puedes confirmarme si hay algún horario disponible entre las 8 y las 11?
+[00:47:15] AGENT (practice): How can I help you today?
+[00:47:17] PATIENT (bot): De acuerdo, lo que necesito es que me confirmes si hay alguna cita disponible por la mañana. ¿Puedes revisar eso, por favor?
+[00:47:35] AGENT (practice): How can I help you today?
+[00:47:36] PATIENT (bot): Vale, muchas gracias. Eso era todo lo que necesitaba. Hasta luego.
+[00:47:47] PATIENT (bot): No, no se trata de eso. Ya lo resolvimos. Gracias, hasta luego.
+[00:47:48] AGENT (practice): Could you tell me more about what you need help with regarding Bali?
+[00:47:56] AGENT (practice): Alright
+[00:47:58] AGENT (practice): If you need anything else, just let me know.
+[00:47:59] PATIENT (bot): De acuerdo, muchas gracias. Adiós.
+[00:48:15] AGENT (practice): Alright if you need anything else
+[00:48:16] AGENT (practice): feel free to ask.
+[00:48:17] AGENT (practice): Have a great day.
+[00:48:18] PATIENT (bot): Gracias, igualmente. Adiós.
+------------------------------------------------------------
+Ended: 2026-08-14T20:48:23.314402

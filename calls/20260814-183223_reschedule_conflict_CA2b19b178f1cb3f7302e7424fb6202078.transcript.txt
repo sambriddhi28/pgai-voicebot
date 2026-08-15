@@ -1,0 +1,31 @@
+Scenario: reschedule_conflict (Rescheduling)
+Description: Reschedule an existing appointment due to a work conflict.
+Started: 2026-08-14T18:32:23.029179
+------------------------------------------------------------
+[22:32:28] AGENT (practice): This call may be recorded for quality and training purposes.
+[22:32:30] AGENT (practice): Para Español, oprima el 2.
+[22:32:30] PATIENT (bot): Lo siento, no tengo la opción de o
+[22:32:32] AGENT (practice): Thank you.
+[22:32:34] PATIENT (bot): Oh, hi, um, I’m calling because I need to reschedule my appointment. It's currently for Thursday at 2 PM, but I have a work conflict. Could you help me find a new time early next week, maybe in the morning?
+[22:32:55] PATIENT (bot): Sure, my first name is Priya and my last name is Nair.
+[22:32:56] AGENT (practice): I can help with that. Before we get started, would you like to create a demo patient profile? I just need your first and last name.
+[22:33:13] AGENT (practice): Your patient profile is set up and your date of birth is July 4, 2000 for demo purposes. How can I help you today?
+[22:33:13] PATIENT (bot): Actually, my real date of birth is July 19th, 1985. I need to reschedule my appointment from this Thursday at 2 PM to an early morning slot next week. Could you check what’s available?
+[22:33:43] AGENT (practice): I see your appointment is scheduled for Tuesday, August 18th at 3 p.m. with Dr. Z. Bignew-Lukosky at Nashville 220 Athens Way. I'll look for early morning openings next week. One moment.
+[22:33:43] PATIENT (bot): Hmm, actually, my original appointment was this Thursday at 2 PM. Could you double-check that for me? I need it moved to early next week, in the morning if possible.
+[22:34:09] AGENT (practice): Your appointment on file is for Tuesday, August 18th at 3 p.m. with Dr. Zignu-Lukosky at Nashville, 220 Athens Way. Would you like to move it to Monday, August 17th at 9.30 a.m. instead?
+[22:34:11] PATIENT (bot): I’m sorry, but I’m pretty sure my appointment was this Thursday at 2 PM. Could you please check again? My date of birth is July 19th, 1985. I need to make sure we’ve got the right appointment before we move it.
+[22:34:47] AGENT (practice): I understand you want to be sure. The only appointment I see on file is for Tuesday, August 18th at 3 p.m. with Dr. Zbigniew Lukoski at Nashville, 220 Athens Way. There are no appointments listed for this Thursday at 2 p.m. Would you like to reschedule the August 18th appointment or do you want to keep it as is?
+[22:34:49] PATIENT (bot): That’s odd. I remember booking it for this Thursday at 2 PM. Let’s go ahead and move that Tuesday, August 18th appointment to Monday, August 17th at 9:30 AM. Then I’ll confirm everything’s correct.
+[22:35:08] AGENT (practice): Before I reschedule, can you tell me the reason you need to move your appointment?
+[22:35:09] PATIENT (bot): Sure, it’s because I have a work conflict on the original appointment day, and I’m only available early next week in the mornings.
+[22:35:35] PATIENT (bot): Yes, that sounds correct. Let’s go ahead and confirm that new appointment time for Monday, August 17th at 9:30 AM. Thanks.
+[22:35:36] AGENT (practice): Thank you. To confirm, you'd like to move your appointment with Dr. Zebunew-Lukoski from Tuesday, August 18th at 3 p.m. to Monday, August 17th at 9.30 a.m. at Nashville, 220 Athens Way. Is that correct?
+[22:35:58] AGENT (practice): Your appointment has been rescheduled to Monday, August 17th at 9.30am with Dr. Zbigniew Likoski at Nashville 220 Athens Way. Would you like me to send you a text message with these details?
+[22:35:58] PATIENT (bot): Yes, that would be great. Please send me a text with the updated details. Thanks so much for your help.
+[22:36:13] AGENT (practice): You're all set. The text with your updated appointment details is on its way. Let me know if you need anything else.
+[22:36:13] PATIENT (bot): Great, that’s all I needed. Thank you so much. Bye now.
+[22:36:21] PATIENT (bot): You too, bye!
+[22:36:22] AGENT (practice): Take care. Have a great day!
+------------------------------------------------------------
+Ended: 2026-08-14T18:36:27.464870

@@ -1,0 +1,111 @@
+Scenario: multiple_requests_one_call (Edge case)
+Description: Bundle several requests into a single call to test topic-switching.
+Started: 2026-08-14T20:51:34.597032
+------------------------------------------------------------
+[00:51:39] AGENT (practice): This call may be recorded for quality and training purposes.
+[00:51:42] AGENT (practice): Para español, oprima el 2.
+[00:51:42] PATIENT (bot): Lo siento, pero no tengo opción para marcar. ¿Podría ayudarle con algo relacionado
+[00:51:43] AGENT (practice): Thank you.
+[00:51:45] PATIENT (bot): Hola, sí, quería ver si puedo cambiar mi cita. Ahora mismo la tengo para el viernes, pero me gustaría moverla al lunes siguiente.
+[00:52:02] AGENT (practice): We're calling Pivot Point Orthopedics. Would you like to create a demo patient profile?
+[00:52:05] PATIENT (bot): Claro, mi nombre es Nina Petrov.
+[00:52:05] AGENT (practice): I just need your first and last name.
+[00:52:12] AGENT (practice): Would you like to connect to a Spanish-speaking agent?
+[00:52:13] PATIENT (bot): No, no es necesario, así está bien. Entonces, ¿podemos cambiar la cita del viernes al lunes, por favor?
+[00:52:25] AGENT (practice): Thank you for letting me know.
+[00:52:29] AGENT (practice): If you need any assistance in English or have any questions, feel free to ask.
+[00:52:30] AGENT (practice): How can I help you today?
+[00:52:31] PATIENT (bot): Bueno, como le decía, me gustaría cambiar mi cita del viernes al lunes. ¿Podría ayudarme con eso primero?
+[00:52:52] AGENT (practice): No problem. If you need any help in English, just let me know how I can assist you.
+[00:52:53] PATIENT (bot): No se preocupe, estoy bien así. Entonces, confirmemos: la cita del viernes se cambia al lunes siguiente. ¿Lo podemos hacer ahora?
+[00:53:16] AGENT (practice): Understood. If you need any help in English, just let me know how I can assist you.
+[00:53:16] PATIENT (bot): Está bien, entonces por favor ayudeme a mover mi cita del viernes al lunes. Luego le consultaré sobre una receta que necesito.
+[00:53:38] AGENT (practice): Understood. If you need any assistance in English, just let me know how I can help.
+[00:53:39] PATIENT (bot): Perfecto, entonces quedamos así: la cita se mueve al lunes. Y ahora, por favor, necesito un resurtido de mi medicamento para la alergia, la cetirizina. ¿Me puede ayudar con eso?
+[00:53:53] AGENT (practice): Great
+[00:53:58] AGENT (practice): How can I assist you today? If you have any questions or need help, just let me know.
+[00:54:00] PATIENT (bot): Claro, entonces ya tenemos la cita cambiada al lunes, ¿verdad? Ahora, por favor, necesito el resurtido de mi cetirizina. Y después, también quería saber qué planes de seguro aceptan.
+[00:54:17] AGENT (practice): Perfecto. En que puedo ayudarte?
+[00:54:19] PATIENT (bot): Pues perfecto, entonces primero, ¿ya quedó la cita para el lunes confirmada? Y luego, ¿podemos procesar el resurtido de la cetirizina? Y por último, me gustaría saber qué seguros aceptan.
+[00:54:44] AGENT (practice): And in the in Cape Puedo are you Darthe hoy?
+[00:54:46] PATIENT (bot): De acuerdo, vamos por partes. Primero: ¿mi cita del viernes ya quedó cambiada al lunes? Luego, necesito el resurtido para mi cetirizina. Y finalmente, ¿me puede decir qué seguros manejan?
+[00:55:11] AGENT (practice): Perfecto, in que puedo ayudarte hoy?
+[00:55:14] PATIENT (bot): Mire, lo que necesito es confirmar que la cita del viernes ya se cambió al lunes. Después, quiero pedir el resurtido de mi medicamento para la alergia, la cetirizina. Y por último, saber qué seguros están aceptando.
+[00:55:39] AGENT (practice): Perfecto. In ke pueno, ayudark hoy.
+[00:55:40] PATIENT (bot): Perfecto, entonces vamos cerrando: la cita ya está para el lunes, el resurtido de la cetirizina está en camino, y solo me falta que me confirmen los seguros que aceptan. ¿Me lo puede decir ahora?
+[00:56:00] AGENT (practice): Geneal, sobriquetima te gustaria congressare oenque pedo iudarte hoi.
+[00:56:02] PATIENT (bot): No necesito hablar con otro equipo. Solo quiero que me confirmen esos tres puntos, por favor: la cita ya movida al lunes, el resurtido de la cetirizina, y los seguros aceptados. ¿Me lo puede confirmar?
+[00:56:26] AGENT (practice): I'm Kay Puedo, I UDART Hawaii.
+[00:56:28] PATIENT (bot): Está bien, vamos a resumir: ya cambiamos la cita al lunes, vamos a procesar el resurtido de la cetirizina, y ahora solo necesito saber qué seguros aceptan. Con esa información ya terminamos.
+[00:56:53] AGENT (practice): Håll i.
+[00:56:53] AGENT (practice): Perfecto. In capoeira, I U-dart.
+[00:56:54] PATIENT (bot): Listo, entonces eso es todo. Gracias por la ayuda. Hasta luego.
+[00:57:05] AGENT (practice): Listo. Como puedo ayudarte.
+[00:57:11] AGENT (practice): CTN's algorithm pre-built to owe necessitas information. Daim y con gusto te ayudo.
+[00:57:12] PATIENT (bot): No, ya está bien. Con lo que me dio es suficiente. Gracias por todo. Que tenga buen día.
+[00:57:28] AGENT (practice): Entendido. Si en elgun momento necessitas ayuda, acquiescere. He algo mas en lo que...
+[00:57:30] PATIENT (bot): No, ya no hay nada más. Muchas gracias, hasta luego.
+[00:57:31] AGENT (practice): Plata a sister koi
+[00:57:43] AGENT (practice): Perfecto, see necessitas Algo on El Futuro. No dudes involver.
+[00:57:46] PATIENT (bot): Igualmente, muchas gracias. Adiós.
+[00:57:46] AGENT (practice): Tenga's Unexcellente Daiya.
+[00:58:07] AGENT (practice): De aquerdo, si necessitas ayuda en el futuro, acui, ester, que, tangas,
+[00:58:08] AGENT (practice): On Buen Dia.
+[00:58:08] PATIENT (bot): Igualmente, que tenga un buen día. Adiós.
+[00:58:28] AGENT (practice): Intended Edo see necessities. I'll go mass and el futuro
+[00:58:35] AGENT (practice): Aqui ester para ayudarte. Que tengas un buen día.
+[00:58:35] PATIENT (bot): Gracias, lo mismo para usted. Hasta luego.
+[00:58:49] AGENT (practice): De nada, si necesitas algo mas, acquiescer, que tengas un excelente dia.
+[00:58:50] PATIENT (bot): Gracias, igualmente. Cuídese, hasta luego.
+[00:59:05] AGENT (practice): De nada. Si necesitas ayuda en el futuro, no dudes en regresar.
+[00:59:06] AGENT (practice): Qua tangas ungrandia.
+[00:59:06] PATIENT (bot): Muchas gracias, le agradezco mucho. Hasta luego.
+[00:59:23] AGENT (practice): Thanata, si necessitas algo mas, acquiescere.
+[00:59:25] AGENT (practice): Que Tiendes An Excellente Gaya
+[00:59:26] PATIENT (bot): Gracias, lo mismo para usted. Hasta pronto.
+[00:59:39] AGENT (practice): De nada. Estoy aquí para ayudarte cuando lo necesites.
+[00:59:41] AGENT (practice): Qua tengas un excelente día.
+[00:59:41] PATIENT (bot): Gracias, igualmente. Adiós.
+[00:59:48] AGENT (practice): Dona nobis pacem.
+[00:59:50] AGENT (practice): Thank you very much. Until next time.
+[00:59:50] PATIENT (bot): ¡Hasta la próxima, cuídese!
+[01:00:05] PATIENT (bot): Gracias, igualmente, hasta luego.
+[01:00:06] AGENT (practice): Quintana is an excellent idea.
+[01:00:18] PATIENT (bot): Hasta luego. Que tenga un gran día.
+[01:00:20] AGENT (practice): De nada. Acquiescer es si necesitas algo mas. Hasta luego.
+[01:00:37] AGENT (practice): De nada. Si necesitas algo mas, acquiescer. Hasta pronto.
+[01:00:37] PATIENT (bot): Perfecto, hasta pronto. Cuídese.
+[01:00:45] AGENT (practice): Perfecto. Si necesitas el domas.
+[01:00:51] PATIENT (bot): Muchas gracias, le agradezco. Adiós.
+[01:00:52] AGENT (practice): No dudes and a sermalow, Quaytanga's ungrandia.
+[01:01:07] AGENT (practice): Perfecto. Si necessitas albo mas.
+[01:01:14] PATIENT (bot): Muy amable, que tenga un día excelente. Adiós.
+[01:01:15] AGENT (practice): AQUI ESTER PARA IUDART QUI TENGAS UN EXCELENTE DAIA
+[01:01:26] AGENT (practice): Gracious, querious, desire, moy amable, C.S.A.C.I.
+[01:01:33] PATIENT (bot): Gracias de nuevo, lo aprecio. Hasta pronto.
+[01:01:34] AGENT (practice): Tello Agrodesco. Si necessitas algo mas, acquisto para ayudarte.
+[01:01:54] AGENT (practice): Muchos gracias. Si necesitas algo más, acuéstere para ayudarte.
+[01:01:56] AGENT (practice): Qua tangas un excelente dia.
+[01:01:57] PATIENT (bot): Muchas gracias, que tenga un excelente día usted también. Adiós.
+[01:02:14] AGENT (practice): Muchos gracias, sin necessitas algo mas.
+[01:02:19] AGENT (practice): Acquia stoi para iudarte, cu tengas un excelente dia.
+[01:02:20] PATIENT (bot): Gracias, igualmente. Hasta luego.
+[01:02:33] PATIENT (bot): Muy amable, gracias. Adiós.
+[01:02:33] AGENT (practice): ANADA SI NECESITAS ALGO MAS AQUI ESTER QUI TENGAS AN EXCELLENTE DAIA
+[01:02:51] AGENT (practice): Denata aqueosterit SI necessitis algomas.
+[01:02:52] PATIENT (bot): Muchas gracias, igualmente. Hasta luego.
+[01:02:52] AGENT (practice): Quatinga's Umbrandia.
+[01:03:31] AGENT (practice): This call may be recorded for quality and training purposes.
+[01:03:33] AGENT (practice): Para Español, oprima el 2.
+[01:03:33] PATIENT (bot): Lo siento, no puedo oprimir botones. Pero estoy aquí para ayudarle.
+[01:03:36] AGENT (practice): Thank you for calling.
+[01:03:38] PATIENT (bot): Claro, para confirmar: la cita ya se cambió al lunes, el resurtido de cetirizina está solicitado, y los seguros que aceptan incluyen Blue Cross Blue Shield, Aetna y Cigna. Si todo está bien, ya quedamos. Gracias y hasta luego.
+[01:03:58] AGENT (practice): Would you like to create a demo patient profile?
+[01:04:01] AGENT (practice): I just need your first and last name to get started.
+[01:04:02] PATIENT (bot): No, gracias. Ya le había dado mi nombre: es Nina Petrov. Y ya terminamos con lo que necesitaba. Le agradezco mucho. Hasta luego.
+[01:04:07] AGENT (practice): Would you like to connect to a Spanish-speaking agent?
+[01:04:10] PATIENT (bot): No, no es necesario. Ya todo está resuelto. Gracias por su ayuda. Hasta luego.
+[01:04:26] AGENT (practice): No problem. If you decide to create a dental patient profile later, you can scan the QR code at the booth. Have a great day!
+[01:04:26] PATIENT (bot): Entendido, muchas gracias. Que tenga un excelente día. Adiós.
+------------------------------------------------------------
+Ended: 2026-08-14T21:04:30.891086

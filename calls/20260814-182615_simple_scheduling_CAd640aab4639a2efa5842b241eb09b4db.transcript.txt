@@ -1,0 +1,82 @@
+Scenario: simple_scheduling (Scheduling)
+Description: Book a routine check-up next week.
+Started: 2026-08-14T18:26:15.282063
+------------------------------------------------------------
+[22:26:21] AGENT (practice): This call may be recorded for quality and training purposes.
+[22:26:23] PATIENT (bot): Eh, hola, sí, prefiero continuar en español. Necesito program
+[22:26:23] AGENT (practice): Para Español, oprima el 2.
+[22:26:25] AGENT (practice): Thank you for
+[22:26:26] PATIENT (bot): Perdón, ¿me podría ayudar con algo? Estoy buscando agendar una cita para un chequeo de rutina la próxima semana, de preferencia en la tarde.
+[22:26:38] AGENT (practice): Hi there.
+[22:26:40] AGENT (practice): How can I help you today?
+[22:26:41] PATIENT (bot): Hola, mira, quiero ver si me puedes ayudar a programar una cita para un chequeo de rutina la próxima semana, en la tarde. Soy Jamie Torres. ¿Podrías decirme qué disponibilidad tienen?
+[22:26:46] PATIENT (bot): No es necesario, puedo seguir hablando así. ¿Me puedes ayudar tú a agendar la cita?
+[22:26:46] AGENT (practice): Would you like to connect to a Spanish-speaking agent?
+[22:27:10] AGENT (practice): with Gostaria Connectors Con Agente que Hable Espanol.
+[22:27:11] PATIENT (bot): No hace falta, de verdad, estoy bien así. Solo necesito la cita para mi chequeo la próxima semana, en la tarde. ¿Qué opciones tienes?
+[22:27:33] AGENT (practice): ¿Decía que lo conecte con un agente que habla español?
+[22:27:35] PATIENT (bot): No, no hace falta. Prefiero seguir contigo. Solo necesito saber qué días tienen disponibles la próxima semana en la tarde para mi chequeo.
+[22:27:48] AGENT (practice): No problem.
+[22:27:49] AGENT (practice): How can I assist you today?
+[22:27:50] PATIENT (bot): Perfecto, necesito agendar mi chequeo de rutina para la próxima semana. ¿Qué tardes tienes disponibles?
+[22:28:00] AGENT (practice): How can I assist you today?
+[22:28:01] PATIENT (bot): Quiero agendar mi chequeo la próxima semana en la tarde. ¿Qué días tienes disponibles?
+[22:28:18] AGENT (practice): What can I help you with today?
+[22:28:19] PATIENT (bot): Estoy buscando un horario en la tarde la próxima semana para un chequeo de rutina. ¿Me puedes decir qué días están disponibles?
+[22:28:37] AGENT (practice): What can I do for you today?
+[22:28:39] PATIENT (bot): Mira, lo que necesito es agendar una cita para un chequeo de rutina. Prefiero que sea la próxima semana en la tarde. ¿Qué horarios tienes disponibles?
+[22:28:53] AGENT (practice): Could you tell me a bit more about what you need help with?
+[22:28:54] PATIENT (bot): Claro, lo que necesito es agendar un chequeo de rutina. Soy Jamie Torres y me interesa algún día de la próxima semana por la tarde. ¿Podrías decirme qué horarios hay disponibles?
+[22:29:09] AGENT (practice): Go ahead, what would you like help with?
+[22:29:10] PATIENT (bot): Quiero agendar un chequeo de rutina para la próxima semana, en la tarde. ¿Tienes algún día disponible que me puedas confirmar?
+[22:29:30] AGENT (practice): Please let me know how I can assist you.
+[22:29:30] PATIENT (bot): Necesito programar una cita para mi chequeo la próxima semana en la tarde, ¿qué opciones tienes?
+[22:29:47] AGENT (practice): Please tell me what you need help with.
+[22:29:49] PATIENT (bot): Claro, necesito agendar una cita para un chequeo de rutina la próxima semana en la tarde. ¿Me podrías decir qué días y horas están disponibles?
+[22:30:09] AGENT (practice): What would you like to do next?
+[22:30:10] PATIENT (bot): Si me puedes decir algún día y hora disponibles en la tarde la próxima semana, así confirmo la cita de una vez.
+[22:30:27] AGENT (practice): What would you like to do?
+[22:30:28] PATIENT (bot): Quiero confirmar una cita para mi chequeo de rutina la próxima semana, en horario de tarde. ¿Qué opciones tienes disponibles?
+[22:30:47] AGENT (practice): What would you like to do next?
+[22:30:48] PATIENT (bot): Me gustaría concretar el día exacto. ¿Podrías decirme algún horario disponible en la tarde la próxima semana?
+[22:31:05] AGENT (practice): what would you like to do?
+[22:31:05] PATIENT (bot): Por ejemplo, ¿tienen alguna cita disponible el martes o el jueves en la tarde?
+[22:31:23] AGENT (practice): Would you like to create a demo patient profile?
+[22:31:25] AGENT (practice): I just need your first and last name to get started.
+[22:31:27] PATIENT (bot): Claro, mi nombre es Jamie Torres. Ahora, ¿qué días y horarios tienes disponibles la próxima semana en la tarde para el chequeo?
+[22:31:39] AGENT (practice): Great! Please tell me your first name.
+[22:31:41] PATIENT (bot): Mi primer nombre es Jamie. Gracias. ¿Y ahora me podrías decir qué opciones de horario tienes en la tarde la próxima semana?
+[22:31:53] AGENT (practice): Thanks. Jamie, what is your last name?
+[22:31:55] PATIENT (bot): Mi apellido es Torres. Ahora con eso, ¿me puedes decir qué tardes están disponibles la próxima semana?
+[22:32:13] AGENT (practice): Thank you, Jamie.
+[22:32:13] AGENT (practice): What is your last name?
+[22:32:14] PATIENT (bot): Torres, mi apellido es Torres. Ahora, ¿podemos revisar los horarios disponibles en la tarde para la semana que viene?
+[22:32:21] AGENT (practice): Your patient profile has been created.
+[22:32:27] AGENT (practice): For dental purposes, your date of birth is July 4th, 2000. How may I help you today?
+[22:32:28] PATIENT (bot): Perdón, pero mi fecha de nacimiento es el 4 de marzo de 1990. ¿Podemos corregir eso y luego sí ver los horarios para la cita?
+[22:32:48] AGENT (practice): You're all set, Jamie Torres.
+[22:32:51] PATIENT (bot): Perfecto, ahora me gustaría que me dijeras qué días y horas en la tarde de la próxima semana tienen disponibles para mi chequeo. Así puedo confirmar la cita.
+[22:32:56] AGENT (practice): What would you like to do next?
+[22:33:04] AGENT (practice): Who can I help you with today, Jamie?
+[22:33:05] PATIENT (bot): Como te decía, quiero programar mi chequeo la próxima semana en la tarde. ¿Me podrías decir qué horarios tienes disponibles?
+[22:33:24] AGENT (practice): What would you like to do next, Jenny?
+[22:33:25] PATIENT (bot): Quiero escoger uno de los horarios disponibles en la tarde. ¿Podrías decirme qué opciones hay para la próxima semana?
+[22:33:39] AGENT (practice): I can only respond in English. Could you please clarify what you need help with?
+[22:33:40] PATIENT (bot): No hay problema, en inglés está bien. I need help scheduling my routine check-up next week in the afternoon. Could you tell me what afternoon slots are available?
+[22:33:57] PATIENT (bot): Genial, espero. Me confirmas en un momento cuáles tardes tienen libres, por favor.
+[22:33:57] AGENT (practice): Let me check which afternoon slots are available for your routine checkup next week.
+[22:34:07] AGENT (practice): Could you clarify what you mean by Kenyal?
+[22:34:11] AGENT (practice): Are you asking about a specific provider or service?
+[22:34:12] PATIENT (bot): No, solo estoy diciendo que me parece bien que revises los horarios disponibles. Quiero saber qué tardes hay libres para programar mi cita.
+[22:34:23] AGENT (practice): No problem.
+[22:34:29] AGENT (practice): Would you like to keep your current appointment on Tuesday, August 18th at 3 p.m., or are you looking to reschedule?
+[22:34:31] PATIENT (bot): No, no tengo ninguna cita actual. Estoy buscando programar una nueva. El martes 13 a las 3 p.m. podría funcionar. ¿Está disponible ese horario?
+[22:34:47] AGENT (practice): Would you like to cancel your current appointment or do you need help with something else?
+[22:34:49] PATIENT (bot): No tengo ninguna cita actual, solo quiero programar una nueva. ¿Podemos confirmar el martes 13 a las 3 p.m.?
+[22:35:11] AGENT (practice): Would you like to make any changes to your appointment, or is there something else I can help you with?
+[22:35:13] PATIENT (bot): No tengo una cita programada aún. Solo quiero agendar mi chequeo el martes 13 a las 3 p.m. ¿Puedes confirmarme si está disponible?
+[22:35:34] AGENT (practice): Is there something else I can help you with today?
+[22:35:35] PATIENT (bot): No, con eso es suficiente. Entonces, confirmo: martes 13 a las 3 p.m. Muchas gracias, hasta luego.
+[22:35:50] PATIENT (bot): Gracias, todo quedó claro. Que tengas un buen día.
+------------------------------------------------------------
+Ended: 2026-08-14T18:35:54.953673

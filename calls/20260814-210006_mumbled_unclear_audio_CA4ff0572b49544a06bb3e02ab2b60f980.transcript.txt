@@ -1,0 +1,23 @@
+Scenario: mumbled_unclear_audio (Edge case)
+Description: Simulate a mumbling/distracted caller with background noise cues.
+Started: 2026-08-14T21:00:06.983358
+------------------------------------------------------------
+[01:00:11] AGENT (practice): This call may be recorded for quality and training purposes.
+[01:00:13] AGENT (practice): Para Español, oprima el 2.
+[01:00:14] PATIENT (bot): Lo siento, no estoy seguro de a qué número debo transferir. ¿Pod
+[01:00:15] AGENT (practice): Thank you
+[01:00:17] PATIENT (bot): Hey, uh, sorry, one sec—um, yeah, I was trying to find out how much a general check-up would cost, you know, without insurance. Could you help me with that?
+[01:00:31] AGENT (practice): I can help with that.
+[01:00:37] PATIENT (bot): Oh, uh, sure, we can do that. My name's Greg Hall.
+[01:00:38] AGENT (practice): Would you like to create a Devo patient profile first? I just need your first and last name.
+[01:00:53] AGENT (practice): Your patient profile is set up and your date of birth is July 4, 2000 for demo purposes.
+[01:00:53] AGENT (practice): May I help you today?
+[01:00:55] PATIENT (bot): Thanks. So, uh, yeah, I was wondering—what’s the cost for a general check-up if I don’t have insurance?
+[01:01:16] AGENT (practice): I don't have exact pricing details for a general checkup without insurance. Costs can vary depending on the type of visit and provider. Would you like me to have the clinic support team follow up with you about self-pay pricing?
+[01:01:17] PATIENT (bot): Yeah, that would be helpful. Could you maybe give me even a ballpark range, or just some idea, before they follow up?
+[01:01:36] AGENT (practice): I don't have access to either the ballpark estimate for self-paying visits. Pricing can depend on the provider and services needed. The Quality Team will reach out soon with details.
+[01:01:37] PATIENT (bot): All right, I get it. I’ll wait for them to reach out. Thanks for your help. That’s all I needed. Take care. Bye.
+[01:01:50] PATIENT (bot): Thanks, you too. Bye.
+[01:01:51] AGENT (practice): You're all set. The clinic team will contact you soon about pricing. Have a great day.
+------------------------------------------------------------
+Ended: 2026-08-14T21:01:56.170767

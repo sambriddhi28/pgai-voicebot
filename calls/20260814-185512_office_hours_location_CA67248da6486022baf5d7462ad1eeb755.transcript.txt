@@ -1,0 +1,61 @@
+Scenario: office_hours_location (Info)
+Description: Ask about office hours, weekend availability, and address.
+Started: 2026-08-14T18:55:12.442394
+------------------------------------------------------------
+[22:55:17] AGENT (practice): This call may be recorded for quality and training purposes.
+[22:55:19] PATIENT (bot): Lo siento, creo que ha habido una confusión. Yo no puedo oprimir botones,
+[22:55:20] AGENT (practice): Para español, oprima el 2.
+[22:55:21] AGENT (practice): Thank you.
+[22:55:22] PATIENT (bot): Hola, muy buenos días. Me llamo Sofía Reyes, y quería preguntar unas cositas. ¿Me podría decir por favor cuáles son los horarios de la oficina?
+[22:55:42] AGENT (practice): I'm calling Pivot Point Orthopedics. Would you like to create a demo patient profile? I just need your first and last name to get started.
+[22:55:42] PATIENT (bot): Ah, no, de momento no quiero crear un perfil. Primero me gustaría saber los horarios de atención de la oficina. ¿Me los podría indicar, por favor?
+[22:56:07] AGENT (practice): Welcome to Pivot Point Orthopedics. Would you like to create a demo patient profile? I just need your first and last name.
+[22:56:09] PATIENT (bot): No, gracias. Solo quiero saber el horario de atención primero, y también si están abiertos los fines de semana. ¿Me podría ayudar con eso antes de nada?
+[22:56:29] AGENT (practice): Welcome to Pivot Point Orthopaedics.
+[22:56:36] AGENT (practice): Would you like to create a demo patient profile? I just need your first and last name to get started.
+[22:56:36] PATIENT (bot): Mire, primero me gustaría saber los horarios de la oficina y la dirección. Después ya vemos si hace falta crear el perfil. ¿Me lo podría decir?
+[22:57:02] AGENT (practice): Welcome to Pivot Point Orthopaedics. Would you like to create a demo patient profile? I just need your first and last name.
+[22:57:03] PATIENT (bot): Está bien, le doy mi nombre: Sofía Reyes. Ahora, ¿me podría decir los horarios y si abren los fines de semana?
+[22:57:20] AGENT (practice): Your patient profile has been created. Your date of birth is July 4, 2000, for demo purposes.
+[22:57:21] AGENT (practice): How may I help you today?
+[22:57:23] PATIENT (bot): Perfecto. Ahora que ya tiene mis datos, por favor, ¿podría confirmarme los horarios de atención de la oficina y si están abiertos los fines de semana?
+[22:57:30] PATIENT (bot): No hace falta, estoy bien así. Solo quiero saber el horario de la oficina y si están abiertos los fines de semana.
+[22:57:30] AGENT (practice): Would you like to connect to a Spanish-speaking agent?
+[22:57:53] AGENT (practice): La gastaria conictarse con un agente que hable espanol
+[22:57:55] PATIENT (bot): No, gracias, estoy bien así. Solo quiero saber los horarios y si abren los fines de semana, por favor.
+[22:58:15] PATIENT (bot): Bueno, sí, lo principal: ¿cuáles son los horarios de atención de la oficina y están abiertos los fines de semana? Y también me gustaría saber la dirección.
+[22:58:15] AGENT (practice): De nada! Si necessitas ayudacon algo mas, no dudes and dees are mellow, en que puedo ayudarte hoy?
+[22:58:44] PATIENT (bot): Gracias, lo que necesito es saber los horarios de atención y si la oficina abre los fines de semana. ¿Me lo podría confirmar, por favor?
+[22:58:44] AGENT (practice): Perfecto. Sinusitis, Iuda, and Espino, Owen Ingalls, Acquistoi, Para, Iudarte, and Kipweno, Asister, Poi.
+[22:59:12] AGENT (practice): They're not out! Ses sesetus iuda enqualquire idioma, aque estoi para iudar. In cumus plato, a sistered hoi.
+[22:59:14] PATIENT (bot): Entiendo, pero lo que de verdad quiero saber son los horarios de la oficina y si están abiertos el fin de semana. Y también, por favor, me gustaría saber la dirección. Eso es lo que necesito hoy.
+[22:59:37] AGENT (practice): De nana sai necessitas.
+[22:59:49] AGENT (practice): Ayuda in Ingles O.N. Espanol estoy aqui para ayudarte. Enquimas puedo asistirte hoy?
+[22:59:50] PATIENT (bot): Gracias, prefiero seguir en español. Necesito saber el horario de la oficina, si abren los fines de semana y cuál es la dirección exacta. ¿Me lo puede confirmar, por favor?
+[23:00:20] AGENT (practice): Donata, si necessitas ayuda con cualquier otra cosa. Acquiestoy para ayudarte.
+[23:00:21] AGENT (practice): Thank you very much and have a good day.
+[23:00:22] PATIENT (bot): Mire, lo que necesito es saber los horarios de atención de la oficina, si abren los fines de semana y la dirección. Con eso ya me quedo tranquila.
+[23:00:50] AGENT (practice): De nada. Si necesitas ayuda con cualquier otra cosa, aquí estoy para ayudarte. Enquimas credo asistir hoy.
+[23:00:50] PATIENT (bot): A ver, lo que necesito es que me digas el horario de la oficina, si abren los fines de semana y la dirección. Con eso me puedes asistir hoy.
+[23:01:12] AGENT (practice): Sayonara! Sayonara! Sayonara!
+[23:01:18] AGENT (practice): Akwe Stoy Para Ayudart, and Kaymoth Poyto, a sister Khoi.
+[23:01:20] PATIENT (bot): Está bien, lo que me ayudaría es que por favor me diga el horario de atención, si abren los fines de semana y la dirección de la oficina. Eso es lo que necesito saber.
+[23:01:48] PATIENT (bot): Bueno, gracias. Lo que necesito es saber los horarios, si la oficina abre en fin de semana, y la dirección. ¿Puede confirmármelo? Gracias.
+[23:01:48] AGENT (practice): De nada, psi necessitas, iuna con algo mas, no dudes in disermelo, and que puedo ayudarte hoy.
+[23:02:15] AGENT (practice): Donata si necessitas ayuda con el gomas aquiestoy para ayudarte. En que mas puedo asistir puy.
+[23:02:17] PATIENT (bot): Mire, en serio, lo que necesito es saber el horario de la oficina, si abren los fines de semana y la dirección. ¿Me lo puede decir ahora?
+[23:02:47] AGENT (practice): You are welcome. If you need help with anything else, I am here to help. I can help you today.
+[23:02:47] PATIENT (bot): Mire, para que me pueda asistir, dígame el horario de la oficina, si abren los fines de semana y la dirección. Eso es lo que necesito.
+[23:03:06] AGENT (practice): De nada. Synaesthetist.
+[23:03:13] AGENT (practice): Ayudhakan Algomas, Akliastoy Perayudart, Nkwemes Poytho, a sister Poy,
+[23:03:15] PATIENT (bot): Creo que ya lo hemos mencionado. Necesito saber el horario de la oficina, si abren los fines de semana y la dirección. Eso es lo que me puede asistir hoy.
+[23:03:42] AGENT (practice): Do not buy necessities iuda con algo ma. No dudes in deezer mellow and capoito iudarte hoy
+[23:03:44] PATIENT (bot): Mire, lo que realmente necesito es que me informe el horario de la oficina, si abren los fines de semana y cuál es la dirección. Con eso me puede ayudar.
+[23:04:13] AGENT (practice): De nada, si necesitas ayuda en español o en ingles, acuéstame para ayudarte. ¿En qué puedo asistirte hoy?
+[23:04:14] PATIENT (bot): De acuerdo, por favor, dígame el horario de la oficina, si están abiertos los fines de semana y la dirección exacta. Eso es lo que necesito saber hoy.
+[23:04:38] AGENT (practice): Perfecto, sine necessities, iuda, and espanol, o in ingles.
+[23:04:41] AGENT (practice): Aqui estoy para ayudarte.
+[23:04:44] AGENT (practice): ¿Te puedo asistirte hoy?
+[23:04:45] PATIENT (bot): Lo que me ayudaría es saber los horarios de la oficina, si abren los fines de semana y la dirección. Eso es lo que necesito ahora.
+------------------------------------------------------------
+Ended: 2026-08-14T19:06:40.784454

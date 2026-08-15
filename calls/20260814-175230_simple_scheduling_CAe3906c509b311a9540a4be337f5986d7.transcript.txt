@@ -1,0 +1,7 @@
+Scenario: simple_scheduling (Scheduling)
+Description: Book a routine check-up next week.
+Started: 2026-08-14T17:52:30.949620
+------------------------------------------------------------
+[21:52:31] SYSTEM/ERROR: {"type": "error", "event_id": "event_ECu7DJW96rRJ3aDIQWuK3", "error": {"type": "invalid_request_error", "code": "beta_api_shape_disabled", "message": "The Realtime Beta API is no longer supported. Please use /v1/realtime for the GA API.", "param": null, "event_id": null}}
+------------------------------------------------------------
+Ended: 2026-08-14T17:52:33.925317

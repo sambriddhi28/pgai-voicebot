@@ -1,0 +1,118 @@
+Scenario: interruption_barge_in (Edge case)
+Description: Interrupt the agent mid-sentence to test barge-in handling.
+Started: 2026-08-14T20:39:53.841703
+------------------------------------------------------------
+[00:39:59] AGENT (practice): This call may be recorded for quality and training purposes.
+[00:40:01] AGENT (practice): Para Español, oprima el 2.
+[00:40:01] PATIENT (bot): Hola, sí, quisiera agendar una cita para algún momento pronto. ¿Me podr
+[00:40:03] PATIENT (bot): Perdón, espere, de hecho, ¿podría ser en la mañana mejor?
+[00:40:04] AGENT (practice): Thank you for calling.
+[00:40:19] PATIENT (bot): Oh, lo siento, no, mire, mi nombre es Ellen Brooks, pero en realidad solo quiero programar una cita para algún momento en la mañana, ¿de acuerdo?
+[00:40:19] AGENT (practice): Pivot Point Orthopedics. Would you like to create a demo patient profile? I just need your first and last name to get started.
+[00:40:34] AGENT (practice): Your patient profile is set up and your date of birth is July 4, 2000 for demo purposes. How may I help you today?
+[00:40:35] PATIENT (bot): Gracias. Entonces, lo que necesito es agendar esa cita, pero en la mañana. ¿Qué opciones tienen disponibles?
+[00:40:41] AGENT (practice): Would you like to connect to a Spanish-speaking agent?
+[00:40:42] PATIENT (bot): No, no es necesario. Podemos seguir así. Solo dígame qué horas de la mañana están disponibles.
+[00:40:58] AGENT (practice): Thank you for letting me know. If you need any assistance in English or have any other questions, feel free to ask.
+[00:40:59] AGENT (practice): How can I help you today?
+[00:41:00] PATIENT (bot): Claro, entonces, para concretar, ¿qué horarios por la mañana podrían ofrecerme?
+[00:41:17] PATIENT (bot): Necesito agendar una cita en la mañana. ¿Qué horarios están disponibles?
+[00:41:17] AGENT (practice): Perfecto! Si prefieres continuar en espanol, no hay problema. En que puedo ayudarte hoy?
+[00:41:33] AGENT (practice): See Prefiers.
+[00:41:37] AGENT (practice): continuer, en espanol, dime, and
+[00:41:41] AGENT (practice): Ke Pueyto Aiyudart.
+[00:41:41] PATIENT (bot): Sí, prefiero seguir en español. Solo necesito saber a qué horas en la mañana me pueden dar cita.
+[00:41:55] PATIENT (bot): Claro,
+[00:41:56] AGENT (practice): PADREAS DARM UNPOCO MASTICONTEXT, O ACLARA OF
+[00:42:08] PATIENT (bot): Sí, gracias. Solo quiero agendar una cita en la mañana. Por favor, dígame qué horarios tiene disponibles a primera hora.
+[00:42:08] AGENT (practice): Qutay Reifiers Con C. Istoy Aquipara Ayudart Con Qualquier Pregunta O Thema Qtangas.
+[00:42:39] AGENT (practice): Podrias dar mas detals o eclairer a cute refires con c. Istoy aque para ayudar con loque necesites.
+[00:42:40] PATIENT (bot): Claro, me refiero a la cita con el doctor. Quiero saber si tienen alguna hora en la mañana, por ejemplo entre las 8 y las 10. ¿Hay algo disponible?
+[00:43:09] AGENT (practice): Padrías darme la información sobre lo que necesitas concierto y estoy aquí para ayudarte en lo que necesites.
+[00:43:10] PATIENT (bot): Claro, solo necesito saber los horarios de la mañana. Dígame, ¿qué horas están disponibles entre 8 y 10?
+[00:43:33] AGENT (practice): In Que Puedo Ayudar, Satiens Una Pregunta Po Necesitas Informacion Sobre Alden Tema Especifico Por Favor de Más Detalles
+[00:43:33] PATIENT (bot): Estoy tratando de agendar una cita en la mañana, entre las 8 y las 10. Por favor, ¿me puede decir qué horario tienen disponible?
+[00:43:59] AGENT (practice): GENIAL! Sober que tema testaria conversar, ok necesitas saber? Estoy aquí para ayudarte.
+[00:44:00] PATIENT (bot): Necesito saber la disponibilidad de citas en la mañana. ¿Tienen algo entre las 8 y las 10?
+[00:44:26] AGENT (practice): Gracias por responder. Que puedo ayudarte hoy? CTN's Alguna Pregunta o Necessities Information Solo Dime.
+[00:44:26] PATIENT (bot): Necesito concretar la cita. Por favor, dígame a qué hora en la mañana está disponible.
+[00:44:51] AGENT (practice): Perfecto. Sober, Chi, Tema, Nesasitas, Ayuda O, Informacion, Istoy, Aquapara, Ayudart, and Loquay Nesasites.
+[00:44:51] PATIENT (bot): Gracias. Mire, solo quiero saber si hay una cita disponible mañana a las 8 o a las 9. ¿Podría confirmarme, por favor?
+[00:45:11] AGENT (practice): Do not see necessities, although mass, aque, ester, para, iudart, howl.
+[00:45:13] AGENT (practice): Eldo Masa Lokekapuera.
+[00:45:17] AGENT (practice): a sastirhoi.
+[00:45:17] PATIENT (bot): Perfecto, entonces confirmemos: ¿mañana a las 8 de la mañana está libre? Solo necesito esa hora confirmada y quedamos con la cita lista.
+[00:45:40] PATIENT (bot): Muchas gracias. Con eso ya tengo todo. Que tenga un buen día. Adiós.
+[00:45:41] AGENT (practice): Excellente, si tienes alguna otra pregunta o necesitas ayuda en el futuro, no dudes en disarmelo. Que tendas un gran dia!
+[00:45:59] AGENT (practice): Perfecto. Sine necessitas. Algo mas. Sine necessitas. Algo mas. Sine necessitas.
+[00:46:02] AGENT (practice): Solo has Mellow Saber, Estoy Aquapara Iudarte.
+[00:46:03] PATIENT (bot): Gracias, ya lo tengo todo claro. Eso era todo. Muchas gracias, hasta luego.
+[00:46:14] AGENT (practice): Do not ask sign necessities.
+[00:46:22] PATIENT (bot): Igualmente, muchas gracias. Que tenga un excelente día. Adiós.
+[00:46:22] AGENT (practice): Iuta and El Futuro Acquiester. Q Tenga's Unexcellante Dia.
+[00:46:44] PATIENT (bot): Gracias, igualmente. Hasta luego.
+[00:46:45] AGENT (practice): De nada, si necesitas algo más, no dudes in pre-cum-tar. Que tengas un buen día.
+[00:46:58] PATIENT (bot): Hasta luego, gracias.
+[00:46:58] AGENT (practice): Psy Necessitas, Alva Maas, Aqueus Verpara Iudarte, Hafta Luego.
+[00:47:19] AGENT (practice): Banana! C. Tien's Masked Preguntas and L. Futuro, No Dudes and Regressar. Q. Tenga's Unexcellente Idea.
+[00:47:19] PATIENT (bot): Muchas gracias, lo aprecio. Hasta la próxima, adiós.
+[00:47:43] PATIENT (bot): Gracias, igualmente. Adiós.
+[00:47:44] AGENT (practice): Donata, sine necessities, iuda, and qual choir momento, aque estere. Cue tengas un gran dia.
+[00:47:55] PATIENT (bot): Perfecto, hasta luego.
+[00:47:56] AGENT (practice): Good night! Thank you for listening to AlgoMath. Good night!
+[00:48:09] PATIENT (bot): Muchas gracias, lo tendré en cuenta. Adiós.
+[00:48:09] AGENT (practice): Perfecto. Si, necesitas, algo, mas, no dudes, and discernmallow. Estoy aquí para ayudarte.
+[00:48:31] PATIENT (bot): Igualmente, que tenga un muy buen día. Adiós.
+[00:48:31] AGENT (practice): Perfecto. Si necessitas ayuda en el futuro aquae ester. Qui tengas un excelente dia.
+[00:48:53] AGENT (practice): Perfecto, CTN's Alguna Otra Consulta, Acquiescer Para Ayudarte, Que Tengas Un Gran Dia.
+[00:48:53] PATIENT (bot): Gracias, lo mismo para usted. Hasta luego.
+[00:49:07] AGENT (practice): Do not a sigh necessities. I'll go moss aqua stair para. I you dart huge changes on excellent a dia
+[00:49:07] PATIENT (bot): Gracias, hasta luego.
+[00:49:22] PATIENT (bot): Gracias, igualmente, que tenga un gran día. Adiós.
+[00:49:22] AGENT (practice): Nada. Si necessitas ayuda en el futuro, acquiescer. Que tengas un gran dia.
+[00:49:34] AGENT (practice): do not find necessities, algorithms,
+[00:49:38] PATIENT (bot): Muchas gracias, igualmente, hasta pronto.
+[00:49:38] AGENT (practice): Acquiescere para iudarte. Que tengas un excelente dia.
+[00:50:00] PATIENT (bot): Muy amable, que tenga un excelente día. Adiós.
+[00:50:00] AGENT (practice): Dinara sy necessitas algo mos acquiescer para ayudarte cutendas unblendia.
+[00:50:23] PATIENT (bot): Gracias, hasta luego.
+[00:50:23] AGENT (practice): De nada, CTNs, Más Preguntas, and El Futuro. No dudes in Red Rosar. Que tengas un excelente día.
+[00:50:37] AGENT (practice): Denada cynecessitis, algomas, aqueous their para-iudart, cutanga's unexcellent idea.
+[00:50:38] PATIENT (bot): Muy amable, cuídese, adiós.
+[00:50:59] PATIENT (bot): Perfecto, muchas gracias. Hasta luego.
+[00:50:59] AGENT (practice): Dinara! Aque estare essai necessitas algo mas. Quede!
+[00:51:13] AGENT (practice): Perfecto, si necessitas, albo mas, acquiescer, para, ayudar, que tengas un excelente dia.
+[00:51:13] PATIENT (bot): Gracias, igualmente. Adiós.
+[00:51:35] PATIENT (bot): De acuerdo, muchas gracias. Hasta luego.
+[00:51:35] AGENT (practice): Perfecto. Suh. Mississittas. AlboMoss. No dudes in DeCirmolo. Estoy aquí para IU-DART.
+[00:51:57] PATIENT (bot): Muchas gracias, igualmente. Adiós.
+[00:51:58] AGENT (practice): Perfecto, CTN's Albuna Otra Consulta, Acquiescer Para Ayudart, Hugh Tanga's Ungran Dia.
+[00:52:20] AGENT (practice): Perfecto, si necesitas ayuda en el futuro aquae ester. Que tengas un excelente dia.
+[00:52:20] PATIENT (bot): Gracias, igualmente. Hasta luego.
+[00:52:34] AGENT (practice): De nada, si necesitas algo mas, acui ester para ayudarte, que tengas un excelente dia.
+[00:52:35] PATIENT (bot): Muchas gracias, igualmente. Adiós.
+[00:52:53] AGENT (practice): Donata Acquiescer S.I. Necessitas Algo Mas.
+[00:52:54] AGENT (practice): Hooray!
+[00:52:56] PATIENT (bot): Claro, me despido. Que esté muy bien.
+[00:53:10] AGENT (practice): Perfecto, we puedo ayudarte, CTNs alguna pregunta o necesitas información, solo dime.
+[00:53:10] PATIENT (bot): Todo bien por ahora, gracias de nuevo. Hasta luego.
+[00:53:28] AGENT (practice): Genial. Sober. Chaitima. Tegustaria.
+[00:53:34] AGENT (practice): Okay, necessita, savor, estoi, aqua, para, iudarte.
+[00:53:35] PATIENT (bot): Todo está bien. Ya quedó la cita. Muchas gracias. Adiós.
+[00:53:59] AGENT (practice): Perfecto. Sober, qui, tema, necessitas, ayuda, o, informacion, isoi, aquilipara, ayudarte, and lo que necesites.
+[00:54:01] PATIENT (bot): Gracias, todo está resuelto. Que tenga un buen día. Adiós.
+[00:54:11] AGENT (practice): Do not have C. necessitas albo mas.
+[00:54:17] AGENT (practice): Acquiescerparaiudarte. Cutengas Unexcellante Dia.
+[00:54:17] PATIENT (bot): Gracias, igualmente, hasta luego.
+[00:54:41] PATIENT (bot): Perfecto, muchas gracias. Hasta luego.
+[00:54:42] AGENT (practice): Janata. Sai necessitas algo mas. Acui ester para iudart. Hew tangas unblendia.
+[00:54:50] AGENT (practice): Perfecto. Psy necessities.
+[00:54:51] AGENT (practice): Alba Ma.
+[00:54:56] PATIENT (bot): Gracias, lo mismo para usted. Hasta pronto.
+[00:54:57] AGENT (practice): Acquiescer Pera Iudarte. Hugh Taintas Unexcellante Dia.
+[00:55:00] AGENT (practice): Transferring you now. Thank you
+[00:55:01] PATIENT (bot): De acuerdo, gracias, estaré pendiente.
+[00:55:06] AGENT (practice): Hello, you've reached the pretty good AI test line, goodbye.
+[00:55:06] PATIENT (bot): Adiós, gracias por su tiempo.
+------------------------------------------------------------
+Ended: 2026-08-14T20:55:15.344679

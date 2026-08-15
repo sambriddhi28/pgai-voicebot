@@ -1,0 +1,26 @@
+Scenario: simple_scheduling (Scheduling)
+Description: Book a routine check-up next week.
+Started: 2026-08-14T18:14:32.332690
+------------------------------------------------------------
+[22:14:38] AGENT (practice): This call may be recorded for quality and training purposes.
+[22:14:39] AGENT (practice): Para Español, oprima el 2.
+[22:14:40] PATIENT (bot): Ah, está bien, pero quiero seguir en inglés por ahora. Estoy
+[22:14:41] AGENT (practice): Welcome.
+[22:14:42] PATIENT (bot): Hi, um, I’m calling to schedule a routine check-up for next week, preferably in the afternoon. Could you help me find a good time?
+[22:15:00] AGENT (practice): I can help with that. Would you like to create a demo patient profile first? I just need your first and last name to get started.
+[22:15:01] PATIENT (bot): Sure, my first name is Jamie, and my last name is Torres.
+[22:15:29] AGENT (practice): Your patient profile is set up and your date of birth is July 4, 2000 for demo purposes. How can I help you today?
+[22:15:30] PATIENT (bot): Oh, actually, my date of birth is March 4th, 1990. Could we correct that first? Then we can go ahead and find a time for my appointment.
+[22:15:43] AGENT (practice): Let me update your data first to March 4th.
+[22:15:46] PATIENT (bot): Sure, take your time.
+[22:15:46] AGENT (practice): 1990. One moment.
+[22:15:48] AGENT (practice): your data.
+[22:15:49] PATIENT (bot): All right, thanks for updating that. Now, can we look at the available afternoon slots next week for my check-up?
+[22:16:12] PATIENT (bot): Let’s go with Tuesday, August 18th at 3 p.m. That works for me. Could you confirm that appointment for me?
+[22:16:13] AGENT (practice): Here are some afternoon openings for your routine checkup next week. On Tuesday, August 18th, you can book at 2 p.m., 3 p.m. or 3.30 p.m. with Dr. Z. Bignew-Lukosky. Would any of these work for you?
+[22:16:43] PATIENT (bot): No, that’s all I needed. Thanks so much for your help. Bye now.
+[22:16:44] AGENT (practice): Your appointment is set for Tuesday, August 18th at 3 p.m. with Dr. Zbigniew Lukoski at Pivot Point Orthopedics. Please bring your photo ID, insurance card, and a list of your current medications. I've also sent you a text with the details. Is there anything else I can help you with?
+[22:16:52] PATIENT (bot): Thanks, you too. Bye.
+[22:16:53] AGENT (practice): You're all set. Have a great day.
+------------------------------------------------------------
+Ended: 2026-08-14T18:16:57.720593

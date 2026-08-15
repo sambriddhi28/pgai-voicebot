@@ -1,0 +1,34 @@
+Scenario: insurance_question (Info)
+Description: Ask whether a specific insurance plan is accepted.
+Started: 2026-08-14T19:01:18.808702
+------------------------------------------------------------
+[23:01:24] AGENT (practice): This call may be recorded for quality and training purposes.
+[23:01:26] AGENT (practice): Para Español, oprima el 2.
+[23:01:26] PATIENT (bot): Oh, lo siento, creo que hay un malentendido. Yo no puedo oprimir botones. ¿
+[23:01:28] AGENT (practice): Bye.
+[23:01:29] PATIENT (bot): Ah, hola, buenas. Estoy llamando porque tengo una duda sobre mi seguro nuevo. ¿Ustedes aceptan el seguro Aetna Choice POS II en su consultorio?
+[23:01:45] AGENT (practice): Thank you for calling Pivot Point Orthopedics.
+[23:01:50] PATIENT (bot): Ah, claro, mi nombre es Tom Baird.
+[23:01:51] AGENT (practice): Would you like to create a demo patient profile? I just need your first and last name.
+[23:01:58] AGENT (practice): Would you like to connect to a Spanish-speaking agent?
+[23:01:58] PATIENT (bot): No, gracias, no hace falta. Podemos seguir en inglés. Solo quiero confirmar lo del seguro primero.
+[23:02:14] AGENT (practice): No problem. Would you like to create a demo patient profile? I just need your first and last name.
+[23:02:15] PATIENT (bot): Mi nombre es Tom Baird. Luego de eso, ¿me podrían confirmar si aceptan el seguro Aetna Choice POS II?
+[23:02:28] AGENT (practice): Your patient profile has been created. Your date of birth is July 4th, 2000 for demo purposes. How may I help you today?
+[23:02:29] PATIENT (bot): Perfecto, gracias. Ahora, ¿me podría confirmar si aceptan el seguro Aetna Choice POS II en su consultorio? Es lo que necesito saber antes de agendar una cita.
+[23:02:43] AGENT (practice): How can I assist you today?
+[23:02:45] PATIENT (bot): Sí, la pregunta principal es sobre mi seguro. ¿Aceptan el seguro Aetna Choice POS II en la clínica? Solo quiero confirmar eso antes de seguir con una cita.
+[23:03:06] AGENT (practice): How can I help you today?
+[23:03:07] PATIENT (bot): Estoy intentando confirmar si ustedes aceptan el seguro Aetna Choice POS II. ¿Podría ayudarme con esa información antes de continuar?
+[23:03:26] AGENT (practice): What will I do for you today?
+[23:03:28] PATIENT (bot): Lo principal es saber si aceptan el seguro Aetna Choice POS II. ¿Me lo podría confirmar, por favor?
+[23:03:45] AGENT (practice): What would you like to do next?
+[23:03:47] PATIENT (bot): Bueno, si no me pueden confirmar lo del seguro, ¿podrían indicarme qué opciones tengo? Por ejemplo, si no lo aceptan, ¿cuál sería el costo como pago directo?
+[23:04:07] AGENT (practice): How can I help you today?
+[23:04:08] PATIENT (bot): Mire, lo principal es saber si aceptan el seguro Aetna Choice POS II. ¿Me lo puede confirmar?
+[23:04:25] AGENT (practice): How can I assist you today?
+[23:04:27] PATIENT (bot): Perdón, pero necesito saber si aceptan mi seguro Aetna Choice POS II. ¿Me puede ayudar con eso, por favor?
+[23:04:45] AGENT (practice): What can I help you with today?
+[23:04:46] PATIENT (bot): Mire, solo quisiera saber si aceptan el seguro Aetna Choice POS II. Eso es lo que necesito antes de seguir con una cita. ¿Me lo puede confirmar?
+------------------------------------------------------------
+Ended: 2026-08-14T19:06:40.779350

@@ -1,0 +1,39 @@
+Scenario: unclear_request (Edge case)
+Description: Deliberately vague opening request to test clarification handling.
+Started: 2026-08-14T19:00:28.305733
+------------------------------------------------------------
+[23:00:33] AGENT (practice): This call may be recorded for quality and training purposes.
+[23:00:36] AGENT (practice): Para Español, oprima el 2.
+[23:00:36] PATIENT (bot): Ah, hola. Estoy teniendo un problema y necesito un poco
+[23:00:38] AGENT (practice): Thank you for calling.
+[23:00:39] PATIENT (bot): Perdón, yo solo necesito saber: tengo una erupción en el brazo desde hace dos días, ¿debería ir a consulta o qué me recomiendan?
+[23:00:43] AGENT (practice): Would you like to connect to a Spanish-speaking agent?
+[23:00:44] PATIENT (bot): No, está bien así. Puedo seguir en español contigo. Solo quiero saber si necesito una cita para esta erupción.
+[23:01:10] AGENT (practice): Sasekia Lokonektokon Onagentake Hable-Espinol.
+[23:01:11] PATIENT (bot): No, no hace falta. De verdad, prefiero que me ayudes tú mismo. ¿Qué debería hacer con esta erupción que tengo desde hace dos días?
+[23:01:24] AGENT (practice): How can I not be today?
+[23:01:25] PATIENT (bot): Bueno, mira, hoy es miércoles 14 de agosto, por si lo necesitas. Pero la pregunta principal es si debo pedir una cita para ver al doctor o no.
+[23:01:47] AGENT (practice): How can I assist you today?
+[23:01:48] PATIENT (bot): Claro, lo que necesito saber es si tengo que venir a la consulta por esta erupción que tengo en el brazo desde hace dos días. ¿Me podrías ayudar con eso?
+[23:02:02] AGENT (practice): Please let me know how I can assist you today.
+[23:02:03] PATIENT (bot): Bueno, como te decía, tengo una erupción en el brazo desde hace dos días, y quiero saber si necesito hacer una cita para que la revisen, o si puedo esperar un poco más.
+[23:02:24] AGENT (practice): Let me know how I can help you today.
+[23:02:26] PATIENT (bot): Lo que necesito saber es si esta erupción en el brazo, que me salió hace dos días, requiere que vaya a una consulta presencial o no. ¿Qué me recomiendas?
+[23:02:46] AGENT (practice): How could I go pee today?
+[23:02:47] PATIENT (bot): Mira, lo que te estoy diciendo es que tengo una erupción en el brazo desde hace dos días. ¿Crees que debería venir a consulta o hay algo que pueda hacer antes?
+[23:03:01] AGENT (practice): Could you please tell me what you need help with today?
+[23:03:01] PATIENT (bot): Claro, te explico: tengo una erupción en el brazo desde hace dos días. ¿Debo hacer una cita para que la revisen?
+[23:03:14] AGENT (practice): What can I do for you today?
+[23:03:14] PATIENT (bot): Bueno, lo que necesito es saber si debería venir a la consulta por esta erupción en mi brazo. ¿Me podrías orientar sobre eso?
+[23:03:32] AGENT (practice): Let me know what you need help with.
+[23:03:33] PATIENT (bot): Mira, tengo una erupción en el brazo desde hace dos días y quiero saber si necesito una cita. ¿Qué me recomiendas hacer?
+[23:03:46] AGENT (practice): Go ahead, what would you like to discuss?
+[23:03:47] PATIENT (bot): La verdad, quiero saber si esta erupción que tengo en el brazo desde hace dos días amerita que saque una cita. ¿Qué me sugieres, necesito una consulta o puedo esperar un poco más?
+[23:04:12] AGENT (practice): I'm listening. What would you like to talk about?
+[23:04:13] PATIENT (bot): Lo que quiero saber es si esta erupción en mi brazo, que lleva dos días, significa que debo venir a consulta. ¿Tú qué opinas?
+[23:04:32] AGENT (practice): What would you like to share?
+[23:04:33] PATIENT (bot): Mira, tengo una erupción en el brazo desde hace dos días. ¿Crees que debo pedir una cita para que la revisen?
+[23:04:43] AGENT (practice): Can you tell me more about what you need help with?
+[23:04:45] PATIENT (bot): Claro, te explico: la erupción en mi brazo apareció hace dos días, es rojiza y me pica un poco. ¿Necesito venir a consulta o hay algo que pueda hacer desde casa?
+------------------------------------------------------------
+Ended: 2026-08-14T19:06:40.708066
